@@ -68,5 +68,19 @@
       "status": "success"
     },
     "error": ""
+  },
+  {
+    "timestamp": "2026-11-28T16:05:59.210802Z",
+    "status": "success",
+    "stats": {
+      "started_at": "2026-11-28T16:05:21.903030Z",
+      "total_fetched": 50,
+      "total_classified": 44,
+      "labels_applied": 44,
+      "errors": [],
+      "finished_at": "2026-11-28T16:05:59.210652Z",
+      "status": "success"
+    },
+    "error": ""
   }
 ]
