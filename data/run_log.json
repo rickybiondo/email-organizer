@@ -96,5 +96,19 @@
       "status": "success"
     },
     "error": ""
+  },
+  {
+    "timestamp": "2026-11-30T20:07:21.056025Z",
+    "status": "success",
+    "stats": {
+      "started_at": "2026-11-30T20:06:38.799319Z",
+      "total_fetched": 50,
+      "total_classified": 50,
+      "labels_applied": 50,
+      "errors": [],
+      "finished_at": "2026-11-30T20:07:21.055890Z",
+      "status": "success"
+    },
+    "error": ""
   }
 ]
