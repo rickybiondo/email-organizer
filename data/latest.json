@@ -1,0 +1,663 @@
+{
+  "briefing": {
+    "date": "2026-12-05",
+    "generated_at": "2026-12-05T16:16:14.570471Z",
+    "summary": {
+      "total_processed": 50,
+      "total_classified": 31,
+      "new_labels_applied": 31,
+      "label_distribution": {
+        "Auto/Newsletter": 25,
+        "Auto/Unclassified": 6,
+        "Auto/Important": 1,
+        "Auto/Promotion": 1
+      }
+    },
+    "sections": {
+      "important": {
+        "title": "⭐ Important",
+        "count": 1,
+        "emails": [
+          {
+            "id": "1a245a66a65be785",
+            "thread_id": "1a245a66a65be785",
+            "sender": "hello@newsl.smartbox.com",
+            "subject": "Mixa e abbina: due regali, un'unica grande occasione",
+            "snippet": "Emozioni, soggiorni, cene e giornate alle terme: acquista 1, il 2° al 50% con il codice HOHOHO. ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
+            "date": "5 Dec 2026 09:58:43 +0000",
+            "labels": [
+              "Auto/Important",
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "keyword:subject:['invoice', 'receipt', 'bill', 'payment', 'due']"
+            ],
+            "confidence": 0.4
+          }
+        ]
+      },
+      "work": {
+        "title": "💼 Work",
+        "count": 0,
+        "emails": []
+      },
+      "personal": {
+        "title": "👤 Personal",
+        "count": 0,
+        "emails": []
+      },
+      "newsletter": {
+        "title": "📰 Newsletters",
+        "count": 25,
+        "emails": [
+          {
+            "id": "1a2464e3a408ce04",
+            "thread_id": "1a2464e3a408ce04",
+            "sender": "idealista@mailing.idealista.it",
+            "subject": "Quando si fa e quando si toglie l'albero di Natale?",
+            "snippet": "Quando fare e smontare l&#39;albero di Natale ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏",
+            "date": "5 Dec 2026 13:01:52 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a246454676814b6",
+            "thread_id": "1a246454676814b6",
+            "sender": "news@email.photosi.com",
+            "subject": "Fino al -40% per riscoprire la magia della stampa 📅 ✨",
+            "snippet": "Calendari per te e per chi ami. PhotoSì Il tuo 2027 è tutto da scrivere... a mano Un anno da scrivere a mano, con le foto di chi ami: i FotoCalendari Gli impegni segnati sul telefono, freddi e",
+            "date": "Sat, 05 Dec 2026 12:54:34 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a245dc88849f2ed",
+            "thread_id": "1a245dc88849f2ed",
+            "sender": "nonrispondere@idealista.it",
+            "subject": "Riepilogo giornaliero dei nuovi annunci",
+            "snippet": "Ti inviamo una novità della tua ricerca salvata. Ciao Riccardo Elleni, Ti inviamo una novità della tua ricerca salvata. Case nella tua zona personalizzata Fino a 800€ Altri 4 filtri Trilocale in Via",
+            "date": "Sat, 5 Dec 2026 12:00:10 +0100 (CET)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a245c01fb861b0b",
+            "thread_id": "1a245c01fb861b0b",
+            "sender": "news@info.thefork.it",
+            "subject": "Riccardo, ultime ore per usare il tuo codice!",
+            "snippet": "Approfittane prima che scada ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌",
+            "date": "Sat, 05 Dec 2026 10:29:07 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a245a66a65be785",
+            "thread_id": "1a245a66a65be785",
+            "sender": "hello@newsl.smartbox.com",
+            "subject": "Mixa e abbina: due regali, un'unica grande occasione",
+            "snippet": "Emozioni, soggiorni, cene e giornate alle terme: acquista 1, il 2° al 50% con il codice HOHOHO. ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
+            "date": "5 Dec 2026 09:58:43 +0000",
+            "labels": [
+              "Auto/Important",
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "keyword:subject:['invoice', 'receipt', 'bill', 'payment', 'due']"
+            ],
+            "confidence": 0.4
+          },
+          {
+            "id": "1a245a0210657375",
+            "thread_id": "1a245a0210657375",
+            "sender": "temu@eu.temuemail.com",
+            "subject": "Please Accept Our Token of Appreciation",
+            "snippet": "3 Items for you. Purchase to get&gt; ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌",
+            "date": "Sat, 05 Dec 2026 09:54:11 +0000 (UTC)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2457009c6160da",
+            "thread_id": "1a2457009c6160da",
+            "sender": "no-reply@danjohn.com",
+            "subject": "Christmas bundle: 2 maglioni a 69,99€",
+            "snippet": "Scopri la promo ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+            "date": "Sat, 05 Dec 2026 09:01:38 +0000 (UTC)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2455dac938ef7e",
+            "thread_id": "1a2455dac938ef7e",
+            "sender": "jobalerts-noreply@linkedin.com",
+            "subject": "KPMG Italy Consultant - Tech Risk | Padova",
+            "snippet": "KPMG Italy Consultant - Tech Risk | Padova: The chance to build a better future is right in… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+            "date": "Sat, 5 Dec 2026 08:41:36 +0000 (GMT)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2455134a32a217",
+            "thread_id": "1a2455134a32a217",
+            "sender": "newsletter@news.veepee.fr",
+            "subject": "Aujourd'hui : Asos, Raven Works, Tineco et 22 autres ventes sur Veepee",
+            "snippet": "25 nouvelles ventes aujourd&#39;hui sur Veepee. ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌",
+            "date": "Sat, 05 Dec 2026 08:27:49 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2453d8a386bda5",
+            "thread_id": "1a2453d8a386bda5",
+            "sender": "hello@careers.businessoffashion.com",
+            "subject": "Assistant Store Manager, Serravalle Outlet at 1913 Group on BoF Careers",
+            "snippet": "Be the first to apply BoF Careers Sign up to the BoF Careers newsletter for weekly expert insights, career advice, and analysis on the future of work, leadership and diversity &amp; inclusion. We have",
+            "date": "5 Dec 2026 00:56:55 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          }
+        ]
+      },
+      "promotion": {
+        "title": "🏷️ Promotions",
+        "count": 1,
+        "emails": [
+          {
+            "id": "1a244ac17972a04d",
+            "thread_id": "1a244ac17972a04d",
+            "sender": "hello@ollama.com",
+            "subject": "Qwen 4 35B is now available on Ollama",
+            "snippet": "Qwen 4 from Alibaba&#39;s Qwen team is now available on Ollama. Qwen 4 is a fast, efficient 35B model with 3.8B parameters active at a time. It can work as an agent locally and matches the much larger",
+            "date": "Sat, 5 Dec 2026 05:27:37 +0000",
+            "labels": [
+              "Auto/Newsletter",
+              "Auto/Promotion"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "header:Precedence"
+            ],
+            "confidence": 0.4
+          }
+        ]
+      },
+      "unclassified": {
+        "title": "❓ Unclassified (Review Needed)",
+        "count": 6,
+        "emails": [
+          {
+            "id": "1a245ae519a1150b",
+            "thread_id": "1a24210583b86af7",
+            "sender": "riccardooelleni@gmail.com",
+            "subject": "Re: Assessment Operations and Engineering - Feedback finale",
+            "snippet": "Buongiorno La ringrazio molto per il riscontro positivo e per la condivisione dei criteri di valutazione. Sono davvero lieto che il percorso dell&#39;Assessment sia andato a buon fine. Confermo con",
+            "date": "Sat, 5 Dec 2026 11:09:45 +0100",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a245a8c17c67478",
+            "thread_id": "1a245a8c17c67478",
+            "sender": "noreply.careers@nestle.com",
+            "subject": "Thank you for applying to ​Nestlé Waters​ - Job application update",
+            "snippet": "Dear Riccardo, Thank you for applying to the position of stage supply Chain production planner. We have reviewed your profile, and after careful consideration, we have decided to pursue other",
+            "date": "Sat, 5 Dec 2026 10:03:36 +0000 (UTC)",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2456ff8df2e470",
+            "thread_id": "1a2456ff8df2e470",
+            "sender": "talentacquisition.people_organization@siemens.com",
+            "subject": "Application draft reminder",
+            "snippet": "Hi Riccardo, You started an application for Working Student Solution Management 40-60% - 528723, but it has not yet been submitted. Your application is currently saved as a draft. Please note that",
+            "date": "Sat, 5 Dec 2026 09:01:34 +0000",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a24210583b86af7",
+            "thread_id": "1a24210583b86af7",
+            "sender": "matilde_pederoda@carraro.com",
+            "subject": "Assessment Operations and Engineering - Feedback finale",
+            "snippet": "Buonasera Riccardo, siamo lieti di comunicarti il nostro feedback positivo in merito ai tuoi risultati dell&#39;Assessment Operations &amp; Engineering! Ti condividiamo i criteri di selezione che",
+            "date": "Fri, 4 Dec 2026 17:18:14 +0000",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a241e9b252ee22b",
+            "thread_id": "1a241e9b252ee22b",
+            "sender": "no-reply@info.trading212.com",
+            "subject": "Reminder: US trading hours change next week",
+            "snippet": "Pre-market trading will start at 21:00 ET, instead of 04:00 ET. ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏",
+            "date": "Fri, 04 Dec 2026 16:36:04 +0000 (UTC)",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a241be6944e0a64",
+            "thread_id": "1a241be6944e0a64",
+            "sender": "riccardooelleni@gmail.com",
+            "subject": "📧 Daily Email Briefing - 2026-12-04",
+            "snippet": "📧 Daily Email Briefing 2026-12-04 50 Processed 50 Classified 50 Labels Applied 3 Active Labels 📰 Newsletters 38 emails news@communication.vivaticket.com I prossimi spettacoli da non perdere nella tua",
+            "date": "Fri, 4 Dec 2026 07:48:47 -0800",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          }
+        ]
+      }
+    },
+    "stats": {
+      "started_at": "2026-12-05T16:15:39.506283Z",
+      "total_fetched": 50,
+      "total_classified": 31,
+      "labels_applied": 31,
+      "errors": []
+    }
+  },
+  "chart_data": {
+    "labels": [
+      "Auto/Newsletter",
+      "Auto/Unclassified",
+      "Auto/Important",
+      "Auto/Promotion"
+    ],
+    "values": [
+      25,
+      6,
+      1,
+      1
+    ]
+  },
+  "sections": {
+    "important": {
+      "title": "⭐ Important",
+      "count": 1,
+      "emails": [
+        {
+          "id": "1a245a66a65be785",
+          "thread_id": "1a245a66a65be785",
+          "sender": "hello@newsl.smartbox.com",
+          "subject": "Mixa e abbina: due regali, un'unica grande occasione",
+          "snippet": "Emozioni, soggiorni, cene e giornate alle terme: acquista 1, il 2° al 50% con il codice HOHOHO. ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
+          "date": "5 Dec 2026 09:58:43 +0000",
+          "labels": [
+            "Auto/Important",
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "keyword:subject:['invoice', 'receipt', 'bill', 'payment', 'due']"
+          ],
+          "confidence": 0.4
+        }
+      ]
+    },
+    "work": {
+      "title": "💼 Work",
+      "count": 0,
+      "emails": []
+    },
+    "personal": {
+      "title": "👤 Personal",
+      "count": 0,
+      "emails": []
+    },
+    "newsletter": {
+      "title": "📰 Newsletters",
+      "count": 25,
+      "emails": [
+        {
+          "id": "1a2464e3a408ce04",
+          "thread_id": "1a2464e3a408ce04",
+          "sender": "idealista@mailing.idealista.it",
+          "subject": "Quando si fa e quando si toglie l'albero di Natale?",
+          "snippet": "Quando fare e smontare l&#39;albero di Natale ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏",
+          "date": "5 Dec 2026 13:01:52 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a246454676814b6",
+          "thread_id": "1a246454676814b6",
+          "sender": "news@email.photosi.com",
+          "subject": "Fino al -40% per riscoprire la magia della stampa 📅 ✨",
+          "snippet": "Calendari per te e per chi ami. PhotoSì Il tuo 2027 è tutto da scrivere... a mano Un anno da scrivere a mano, con le foto di chi ami: i FotoCalendari Gli impegni segnati sul telefono, freddi e",
+          "date": "Sat, 05 Dec 2026 12:54:34 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a245dc88849f2ed",
+          "thread_id": "1a245dc88849f2ed",
+          "sender": "nonrispondere@idealista.it",
+          "subject": "Riepilogo giornaliero dei nuovi annunci",
+          "snippet": "Ti inviamo una novità della tua ricerca salvata. Ciao Riccardo Elleni, Ti inviamo una novità della tua ricerca salvata. Case nella tua zona personalizzata Fino a 800€ Altri 4 filtri Trilocale in Via",
+          "date": "Sat, 5 Dec 2026 12:00:10 +0100 (CET)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a245c01fb861b0b",
+          "thread_id": "1a245c01fb861b0b",
+          "sender": "news@info.thefork.it",
+          "subject": "Riccardo, ultime ore per usare il tuo codice!",
+          "snippet": "Approfittane prima che scada ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌",
+          "date": "Sat, 05 Dec 2026 10:29:07 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a245a66a65be785",
+          "thread_id": "1a245a66a65be785",
+          "sender": "hello@newsl.smartbox.com",
+          "subject": "Mixa e abbina: due regali, un'unica grande occasione",
+          "snippet": "Emozioni, soggiorni, cene e giornate alle terme: acquista 1, il 2° al 50% con il codice HOHOHO. ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
+          "date": "5 Dec 2026 09:58:43 +0000",
+          "labels": [
+            "Auto/Important",
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "keyword:subject:['invoice', 'receipt', 'bill', 'payment', 'due']"
+          ],
+          "confidence": 0.4
+        },
+        {
+          "id": "1a245a0210657375",
+          "thread_id": "1a245a0210657375",
+          "sender": "temu@eu.temuemail.com",
+          "subject": "Please Accept Our Token of Appreciation",
+          "snippet": "3 Items for you. Purchase to get&gt; ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌",
+          "date": "Sat, 05 Dec 2026 09:54:11 +0000 (UTC)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2457009c6160da",
+          "thread_id": "1a2457009c6160da",
+          "sender": "no-reply@danjohn.com",
+          "subject": "Christmas bundle: 2 maglioni a 69,99€",
+          "snippet": "Scopri la promo ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+          "date": "Sat, 05 Dec 2026 09:01:38 +0000 (UTC)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2455dac938ef7e",
+          "thread_id": "1a2455dac938ef7e",
+          "sender": "jobalerts-noreply@linkedin.com",
+          "subject": "KPMG Italy Consultant - Tech Risk | Padova",
+          "snippet": "KPMG Italy Consultant - Tech Risk | Padova: The chance to build a better future is right in… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+          "date": "Sat, 5 Dec 2026 08:41:36 +0000 (GMT)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2455134a32a217",
+          "thread_id": "1a2455134a32a217",
+          "sender": "newsletter@news.veepee.fr",
+          "subject": "Aujourd'hui : Asos, Raven Works, Tineco et 22 autres ventes sur Veepee",
+          "snippet": "25 nouvelles ventes aujourd&#39;hui sur Veepee. ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌",
+          "date": "Sat, 05 Dec 2026 08:27:49 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2453d8a386bda5",
+          "thread_id": "1a2453d8a386bda5",
+          "sender": "hello@careers.businessoffashion.com",
+          "subject": "Assistant Store Manager, Serravalle Outlet at 1913 Group on BoF Careers",
+          "snippet": "Be the first to apply BoF Careers Sign up to the BoF Careers newsletter for weekly expert insights, career advice, and analysis on the future of work, leadership and diversity &amp; inclusion. We have",
+          "date": "5 Dec 2026 00:56:55 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        }
+      ]
+    },
+    "promotion": {
+      "title": "🏷️ Promotions",
+      "count": 1,
+      "emails": [
+        {
+          "id": "1a244ac17972a04d",
+          "thread_id": "1a244ac17972a04d",
+          "sender": "hello@ollama.com",
+          "subject": "Qwen 4 35B is now available on Ollama",
+          "snippet": "Qwen 4 from Alibaba&#39;s Qwen team is now available on Ollama. Qwen 4 is a fast, efficient 35B model with 3.8B parameters active at a time. It can work as an agent locally and matches the much larger",
+          "date": "Sat, 5 Dec 2026 05:27:37 +0000",
+          "labels": [
+            "Auto/Newsletter",
+            "Auto/Promotion"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "header:Precedence"
+          ],
+          "confidence": 0.4
+        }
+      ]
+    },
+    "unclassified": {
+      "title": "❓ Unclassified (Review Needed)",
+      "count": 6,
+      "emails": [
+        {
+          "id": "1a245ae519a1150b",
+          "thread_id": "1a24210583b86af7",
+          "sender": "riccardooelleni@gmail.com",
+          "subject": "Re: Assessment Operations and Engineering - Feedback finale",
+          "snippet": "Buongiorno La ringrazio molto per il riscontro positivo e per la condivisione dei criteri di valutazione. Sono davvero lieto che il percorso dell&#39;Assessment sia andato a buon fine. Confermo con",
+          "date": "Sat, 5 Dec 2026 11:09:45 +0100",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a245a8c17c67478",
+          "thread_id": "1a245a8c17c67478",
+          "sender": "noreply.careers@nestle.com",
+          "subject": "Thank you for applying to ​Nestlé Waters​ - Job application update",
+          "snippet": "Dear Riccardo, Thank you for applying to the position of stage supply Chain production planner. We have reviewed your profile, and after careful consideration, we have decided to pursue other",
+          "date": "Sat, 5 Dec 2026 10:03:36 +0000 (UTC)",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2456ff8df2e470",
+          "thread_id": "1a2456ff8df2e470",
+          "sender": "talentacquisition.people_organization@siemens.com",
+          "subject": "Application draft reminder",
+          "snippet": "Hi Riccardo, You started an application for Working Student Solution Management 40-60% - 528723, but it has not yet been submitted. Your application is currently saved as a draft. Please note that",
+          "date": "Sat, 5 Dec 2026 09:01:34 +0000",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a24210583b86af7",
+          "thread_id": "1a24210583b86af7",
+          "sender": "matilde_pederoda@carraro.com",
+          "subject": "Assessment Operations and Engineering - Feedback finale",
+          "snippet": "Buonasera Riccardo, siamo lieti di comunicarti il nostro feedback positivo in merito ai tuoi risultati dell&#39;Assessment Operations &amp; Engineering! Ti condividiamo i criteri di selezione che",
+          "date": "Fri, 4 Dec 2026 17:18:14 +0000",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a241e9b252ee22b",
+          "thread_id": "1a241e9b252ee22b",
+          "sender": "no-reply@info.trading212.com",
+          "subject": "Reminder: US trading hours change next week",
+          "snippet": "Pre-market trading will start at 21:00 ET, instead of 04:00 ET. ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏",
+          "date": "Fri, 04 Dec 2026 16:36:04 +0000 (UTC)",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a241be6944e0a64",
+          "thread_id": "1a241be6944e0a64",
+          "sender": "riccardooelleni@gmail.com",
+          "subject": "📧 Daily Email Briefing - 2026-12-04",
+          "snippet": "📧 Daily Email Briefing 2026-12-04 50 Processed 50 Classified 50 Labels Applied 3 Active Labels 📰 Newsletters 38 emails news@communication.vivaticket.com I prossimi spettacoli da non perdere nella tua",
+          "date": "Fri, 4 Dec 2026 07:48:47 -0800",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        }
+      ]
+    }
+  },
+  "last_updated": "2026-12-05T16:16:14.571130Z"
+}
