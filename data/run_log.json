@@ -166,5 +166,19 @@
       "status": "success"
     },
     "error": ""
+  },
+  {
+    "timestamp": "2026-12-06T16:17:14.683729Z",
+    "status": "success",
+    "stats": {
+      "started_at": "2026-12-06T16:16:43.269420Z",
+      "total_fetched": 50,
+      "total_classified": 26,
+      "labels_applied": 26,
+      "errors": [],
+      "finished_at": "2026-12-06T16:17:14.683587Z",
+      "status": "success"
+    },
+    "error": ""
   }
 ]
