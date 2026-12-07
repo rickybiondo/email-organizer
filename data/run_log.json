@@ -180,5 +180,19 @@
       "status": "success"
     },
     "error": ""
+  },
+  {
+    "timestamp": "2026-12-07T20:40:54.654212Z",
+    "status": "success",
+    "stats": {
+      "started_at": "2026-12-07T20:40:20.182727Z",
+      "total_fetched": 50,
+      "total_classified": 36,
+      "labels_applied": 36,
+      "errors": [],
+      "finished_at": "2026-12-07T20:40:54.654033Z",
+      "status": "success"
+    },
+    "error": ""
   }
 ]
