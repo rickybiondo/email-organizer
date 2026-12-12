@@ -1,0 +1,730 @@
+{
+  "briefing": {
+    "date": "2026-12-12",
+    "generated_at": "2026-12-12T00:22:22.555097Z",
+    "summary": {
+      "total_processed": 50,
+      "total_classified": 50,
+      "new_labels_applied": 50,
+      "label_distribution": {
+        "Auto/Newsletter": 44,
+        "Auto/Promotion": 4,
+        "Auto/Unclassified": 6
+      }
+    },
+    "sections": {
+      "important": {
+        "title": "⭐ Important",
+        "count": 0,
+        "emails": []
+      },
+      "work": {
+        "title": "💼 Work",
+        "count": 0,
+        "emails": []
+      },
+      "personal": {
+        "title": "👤 Personal",
+        "count": 0,
+        "emails": []
+      },
+      "newsletter": {
+        "title": "📰 Newsletters",
+        "count": 44,
+        "emails": [
+          {
+            "id": "1a26786ee2830822",
+            "thread_id": "1a26786ee2830822",
+            "sender": "newsletters-noreply@linkedin.com",
+            "subject": "5 must reads for the weekend",
+            "snippet": "We keep our ear to the ground for the interesting stats, insights and… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+            "date": "Fri, 11 Dec 2026 23:53:45 +0000 (GMT)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a266d5410b904f4",
+            "thread_id": "1a266d5410b904f4",
+            "sender": "activision@comms.activision.com",
+            "subject": "Spyro: A Realm Beyond Lands on April 2nd!",
+            "snippet": "Pre-order now and get the Chonky Spyro Skin and up to 3-days early access. Spyro: A Realm Beyond key art. IT&#39;S TIME TO TAKE FLIGHT A new Spyro™ adventure awaits! Spread your wings and blaze a path",
+            "date": "Fri, 11 Dec 2026 20:19:35 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a266bce86bc737b",
+            "thread_id": "1a266bce86bc737b",
+            "sender": "noreplybpgo@bkk.hu",
+            "subject": "The Budapest Card is now available in BudapestGO",
+            "snippet": "Dear Riccardo Elleni, Open a window and take a peek into the future of Budapest and the metropolitan area! This December we&#39;ve prepared a special Advent calendar for you: discover day by day how",
+            "date": "Thu, 10 Dec 2026 22:40:30 +0100",
+            "labels": [
+              "Auto/Newsletter",
+              "Auto/Promotion"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "header:Precedence"
+            ],
+            "confidence": 0.4
+          },
+          {
+            "id": "1a266b075e8c9ae3",
+            "thread_id": "1a266b075e8c9ae3",
+            "sender": "updates@academia-mail.com",
+            "subject": "Your copy · PDF",
+            "snippet": "PDF · Dear Riccardo,‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ",
+            "date": "Fri, 11 Dec 2026 19:59:29 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2669b32033e1de",
+            "thread_id": "1a2669b32033e1de",
+            "sender": "info@members.netflix.com",
+            "subject": "Kids update: Recap for Kids",
+            "snippet": "Plus recommendations we think they&#39;ll enjoy. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+            "date": "Fri, 11 Dec 2026 19:36:16 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a26689010ebc493",
+            "thread_id": "1a26689010ebc493",
+            "sender": "noreply@myempire.com",
+            "subject": "10 Spins di Bonus ricevuto",
+            "snippet": "Attiva il tuo bonus di ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏",
+            "date": "Fri, 11 Dec 2026 19:16:23 +0000 (UTC)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2667b0356e9c92",
+            "thread_id": "1a2667b0356e9c92",
+            "sender": "newsletter@comunicazioni.sisal.it",
+            "subject": "👑 Flash Bet: missione attiva ⚽",
+            "snippet": "Le missioni We Sisal pensate per te ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ",
+            "date": "Fri, 11 Dec 2026 19:00:00 +0000 (UTC)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a26678a68b0b487",
+            "thread_id": "1a26678a68b0b487",
+            "sender": "news@communication.vivaticket.com",
+            "subject": "A Natale regala l’opera in Arena (promo speciale)!",
+            "snippet": "Regala un&#39;emozione speciale: una notte d&#39;opera sotto le stelle all&#39;Arena di Verona Opera Festival! ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+            "date": "Fri, 11 Dec 2026 19:58:32 +0100 (CET)",
+            "labels": [
+              "Auto/Newsletter",
+              "Auto/Promotion"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "header:Precedence"
+            ],
+            "confidence": 0.4
+          },
+          {
+            "id": "1a2663bc1d673108",
+            "thread_id": "1a2663bc1d673108",
+            "sender": "hello@newsl.smartbox.com",
+            "subject": "Regala un weekend speciale: 30 € di sconto sui soggiorni",
+            "snippet": "Solo per 3 giorni, con una spesa minima di 100 €. ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
+            "date": "11 Dec 2026 17:51:33 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2660f76c77cc04",
+            "thread_id": "1a2660f76c77cc04",
+            "sender": "premium@academia-mail.com",
+            "subject": "Daniele Bello mentioned R. Elleni",
+            "snippet": "Academia.edu Dear Riccardo, “R. Elleni” was mentioned by “Daniele Bello”. View your Mention ▸ This is not me 580 California St., Suite 400, San Francisco, CA, 94104 Unsubscribe Privacy Policy Terms of",
+            "date": "Fri, 11 Dec 2026 17:03:39 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          }
+        ]
+      },
+      "promotion": {
+        "title": "🏷️ Promotions",
+        "count": 4,
+        "emails": [
+          {
+            "id": "1a266bce86bc737b",
+            "thread_id": "1a266bce86bc737b",
+            "sender": "noreplybpgo@bkk.hu",
+            "subject": "The Budapest Card is now available in BudapestGO",
+            "snippet": "Dear Riccardo Elleni, Open a window and take a peek into the future of Budapest and the metropolitan area! This December we&#39;ve prepared a special Advent calendar for you: discover day by day how",
+            "date": "Thu, 10 Dec 2026 22:40:30 +0100",
+            "labels": [
+              "Auto/Newsletter",
+              "Auto/Promotion"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "header:Precedence"
+            ],
+            "confidence": 0.4
+          },
+          {
+            "id": "1a26678a68b0b487",
+            "thread_id": "1a26678a68b0b487",
+            "sender": "news@communication.vivaticket.com",
+            "subject": "A Natale regala l’opera in Arena (promo speciale)!",
+            "snippet": "Regala un&#39;emozione speciale: una notte d&#39;opera sotto le stelle all&#39;Arena di Verona Opera Festival! ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+            "date": "Fri, 11 Dec 2026 19:58:32 +0100 (CET)",
+            "labels": [
+              "Auto/Newsletter",
+              "Auto/Promotion"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "header:Precedence"
+            ],
+            "confidence": 0.4
+          },
+          {
+            "id": "1a2660d1969f8b34",
+            "thread_id": "1a2660d1969f8b34",
+            "sender": "alessio@startupgeeks.it",
+            "subject": "Perché nel 2027 nessuno ha scritto della tua startup?",
+            "snippet": "Te lo chiedo adesso, finché la risposta si può ancora cambiare. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+            "date": "Fri, 11 Dec 2026 18:00:47 +0100",
+            "labels": [
+              "Auto/Newsletter",
+              "Auto/Promotion"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "header:Precedence"
+            ],
+            "confidence": 0.4
+          },
+          {
+            "id": "1a2641f0ce6e7f6b",
+            "thread_id": "1a2641f0ce6e7f6b",
+            "sender": "thebatch@deeplearning.ai",
+            "subject": "Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
+            "snippet": "AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing tasks. But research shows that letting AI think for you means you learn and retain less",
+            "date": "Fri, 11 Dec 2026 00:01:23 -0800",
+            "labels": [
+              "Auto/Newsletter",
+              "Auto/Promotion"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "header:Precedence"
+            ],
+            "confidence": 0.4
+          }
+        ]
+      },
+      "unclassified": {
+        "title": "❓ Unclassified (Review Needed)",
+        "count": 6,
+        "emails": [
+          {
+            "id": "1a2662794e223791",
+            "thread_id": "1a2662794e223791",
+            "sender": "hello@info.grammarly.com",
+            "subject": "Welcome to Grammarly Pro 🎉",
+            "snippet": "Learn about your free trial. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+            "date": "Fri, 11 Dec 2026 17:29:58 +0000",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a26622fd02019e9",
+            "thread_id": "1a26622fd02019e9",
+            "sender": "assistenza@paypal.it",
+            "subject": "Paga in modo ancora più rapido sui dispositivi affidabili",
+            "snippet": "Riccardo Elleni, ora puoi pagare più velocemente con PayPal. Ciao Riccardo Elleni Abbiamo velocizzato la procedura di pagamento con PayPal Desktop Chrome Windows 11 Poiché riconosciamo questo",
+            "date": "Fri, 11 Dec 2026 09:24:57 -0800",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a265fb519fa6fc0",
+            "thread_id": "1a265fb519fa6fc0",
+            "sender": "info@trading212.com",
+            "subject": "📝 We are updating our terms",
+            "snippet": "Hi Riccardo! We&#39;re updating our terms. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+            "date": "Fri, 11 Dec 2026 16:41:36 +0000 (UTC)",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a265759d7dc293b",
+            "thread_id": "1a265759d7dc293b",
+            "sender": "italo@mailing.italotreno.it",
+            "subject": "Metti un viaggio sotto l’albero! Parti con gli sconti di Italo dal -10% al -20%.",
+            "snippet": "Scopri le novità di Italo! Sconti dal -10% al -20%, Concorso Italo Più e Italo RedCarpet. Leggi la newsletter online CODICE ITALO PIÙ: 12057608 Metti un viaggio sotto l&#39;albero! Parti con gli scont",
+            "date": "Fri, 11 Dec 2026 15:15:33 +0100",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a26542706895b6f",
+            "thread_id": "1a26542706895b6f",
+            "sender": "no-reply@revolut.com",
+            "subject": "Your local bank account is waiting for you 🇮🇹",
+            "snippet": "Get your Italian account today Experience smoother, faster payments with a local bank account Get my Italian account Hi Riccardo, We just wanted to remind you that with a local bank account, you can",
+            "date": "Fri, 11 Dec 2026 13:19:42 +0000",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2653565e7ee747",
+            "thread_id": "1a2653565e7ee747",
+            "sender": "noreply@send.toget4u.com",
+            "subject": "C'è un'offerta di lavoro per te",
+            "snippet": "ToGet4U PEOPLE YOU NEED CANDIDATURE Nuova offerta di lavoro! 📩 Ciao Riccardo Elleni, Potrebbe interessarti questa offerta di lavoro: FACCHINI X EVENTO - TORINO (O26-15350). 📍 LOCALITÀ Torino",
+            "date": "Fri, 11 Dec 2026 13:05:27 +0000",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          }
+        ]
+      }
+    },
+    "stats": {
+      "started_at": "2026-12-12T00:21:43.803086Z",
+      "total_fetched": 50,
+      "total_classified": 50,
+      "labels_applied": 50,
+      "errors": []
+    }
+  },
+  "chart_data": {
+    "labels": [
+      "Auto/Newsletter",
+      "Auto/Promotion",
+      "Auto/Unclassified"
+    ],
+    "values": [
+      44,
+      4,
+      6
+    ]
+  },
+  "sections": {
+    "important": {
+      "title": "⭐ Important",
+      "count": 0,
+      "emails": []
+    },
+    "work": {
+      "title": "💼 Work",
+      "count": 0,
+      "emails": []
+    },
+    "personal": {
+      "title": "👤 Personal",
+      "count": 0,
+      "emails": []
+    },
+    "newsletter": {
+      "title": "📰 Newsletters",
+      "count": 44,
+      "emails": [
+        {
+          "id": "1a26786ee2830822",
+          "thread_id": "1a26786ee2830822",
+          "sender": "newsletters-noreply@linkedin.com",
+          "subject": "5 must reads for the weekend",
+          "snippet": "We keep our ear to the ground for the interesting stats, insights and… ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+          "date": "Fri, 11 Dec 2026 23:53:45 +0000 (GMT)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a266d5410b904f4",
+          "thread_id": "1a266d5410b904f4",
+          "sender": "activision@comms.activision.com",
+          "subject": "Spyro: A Realm Beyond Lands on April 2nd!",
+          "snippet": "Pre-order now and get the Chonky Spyro Skin and up to 3-days early access. Spyro: A Realm Beyond key art. IT&#39;S TIME TO TAKE FLIGHT A new Spyro™ adventure awaits! Spread your wings and blaze a path",
+          "date": "Fri, 11 Dec 2026 20:19:35 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a266bce86bc737b",
+          "thread_id": "1a266bce86bc737b",
+          "sender": "noreplybpgo@bkk.hu",
+          "subject": "The Budapest Card is now available in BudapestGO",
+          "snippet": "Dear Riccardo Elleni, Open a window and take a peek into the future of Budapest and the metropolitan area! This December we&#39;ve prepared a special Advent calendar for you: discover day by day how",
+          "date": "Thu, 10 Dec 2026 22:40:30 +0100",
+          "labels": [
+            "Auto/Newsletter",
+            "Auto/Promotion"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "header:Precedence"
+          ],
+          "confidence": 0.4
+        },
+        {
+          "id": "1a266b075e8c9ae3",
+          "thread_id": "1a266b075e8c9ae3",
+          "sender": "updates@academia-mail.com",
+          "subject": "Your copy · PDF",
+          "snippet": "PDF · Dear Riccardo,‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ",
+          "date": "Fri, 11 Dec 2026 19:59:29 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2669b32033e1de",
+          "thread_id": "1a2669b32033e1de",
+          "sender": "info@members.netflix.com",
+          "subject": "Kids update: Recap for Kids",
+          "snippet": "Plus recommendations we think they&#39;ll enjoy. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+          "date": "Fri, 11 Dec 2026 19:36:16 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a26689010ebc493",
+          "thread_id": "1a26689010ebc493",
+          "sender": "noreply@myempire.com",
+          "subject": "10 Spins di Bonus ricevuto",
+          "snippet": "Attiva il tuo bonus di ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏",
+          "date": "Fri, 11 Dec 2026 19:16:23 +0000 (UTC)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2667b0356e9c92",
+          "thread_id": "1a2667b0356e9c92",
+          "sender": "newsletter@comunicazioni.sisal.it",
+          "subject": "👑 Flash Bet: missione attiva ⚽",
+          "snippet": "Le missioni We Sisal pensate per te ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ",
+          "date": "Fri, 11 Dec 2026 19:00:00 +0000 (UTC)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a26678a68b0b487",
+          "thread_id": "1a26678a68b0b487",
+          "sender": "news@communication.vivaticket.com",
+          "subject": "A Natale regala l’opera in Arena (promo speciale)!",
+          "snippet": "Regala un&#39;emozione speciale: una notte d&#39;opera sotto le stelle all&#39;Arena di Verona Opera Festival! ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+          "date": "Fri, 11 Dec 2026 19:58:32 +0100 (CET)",
+          "labels": [
+            "Auto/Newsletter",
+            "Auto/Promotion"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "header:Precedence"
+          ],
+          "confidence": 0.4
+        },
+        {
+          "id": "1a2663bc1d673108",
+          "thread_id": "1a2663bc1d673108",
+          "sender": "hello@newsl.smartbox.com",
+          "subject": "Regala un weekend speciale: 30 € di sconto sui soggiorni",
+          "snippet": "Solo per 3 giorni, con una spesa minima di 100 €. ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
+          "date": "11 Dec 2026 17:51:33 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2660f76c77cc04",
+          "thread_id": "1a2660f76c77cc04",
+          "sender": "premium@academia-mail.com",
+          "subject": "Daniele Bello mentioned R. Elleni",
+          "snippet": "Academia.edu Dear Riccardo, “R. Elleni” was mentioned by “Daniele Bello”. View your Mention ▸ This is not me 580 California St., Suite 400, San Francisco, CA, 94104 Unsubscribe Privacy Policy Terms of",
+          "date": "Fri, 11 Dec 2026 17:03:39 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        }
+      ]
+    },
+    "promotion": {
+      "title": "🏷️ Promotions",
+      "count": 4,
+      "emails": [
+        {
+          "id": "1a266bce86bc737b",
+          "thread_id": "1a266bce86bc737b",
+          "sender": "noreplybpgo@bkk.hu",
+          "subject": "The Budapest Card is now available in BudapestGO",
+          "snippet": "Dear Riccardo Elleni, Open a window and take a peek into the future of Budapest and the metropolitan area! This December we&#39;ve prepared a special Advent calendar for you: discover day by day how",
+          "date": "Thu, 10 Dec 2026 22:40:30 +0100",
+          "labels": [
+            "Auto/Newsletter",
+            "Auto/Promotion"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "header:Precedence"
+          ],
+          "confidence": 0.4
+        },
+        {
+          "id": "1a26678a68b0b487",
+          "thread_id": "1a26678a68b0b487",
+          "sender": "news@communication.vivaticket.com",
+          "subject": "A Natale regala l’opera in Arena (promo speciale)!",
+          "snippet": "Regala un&#39;emozione speciale: una notte d&#39;opera sotto le stelle all&#39;Arena di Verona Opera Festival! ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+          "date": "Fri, 11 Dec 2026 19:58:32 +0100 (CET)",
+          "labels": [
+            "Auto/Newsletter",
+            "Auto/Promotion"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "header:Precedence"
+          ],
+          "confidence": 0.4
+        },
+        {
+          "id": "1a2660d1969f8b34",
+          "thread_id": "1a2660d1969f8b34",
+          "sender": "alessio@startupgeeks.it",
+          "subject": "Perché nel 2027 nessuno ha scritto della tua startup?",
+          "snippet": "Te lo chiedo adesso, finché la risposta si può ancora cambiare. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+          "date": "Fri, 11 Dec 2026 18:00:47 +0100",
+          "labels": [
+            "Auto/Newsletter",
+            "Auto/Promotion"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "header:Precedence"
+          ],
+          "confidence": 0.4
+        },
+        {
+          "id": "1a2641f0ce6e7f6b",
+          "thread_id": "1a2641f0ce6e7f6b",
+          "sender": "thebatch@deeplearning.ai",
+          "subject": "Amazon’s Open Model, A Cryptic Warning, Meta’s Latest AI Gadget, Research on Agentic Memory",
+          "snippet": "AI chatbots are terrible for learning. Mainstream AI systems are great at giving you an answer and at completing tasks. But research shows that letting AI think for you means you learn and retain less",
+          "date": "Fri, 11 Dec 2026 00:01:23 -0800",
+          "labels": [
+            "Auto/Newsletter",
+            "Auto/Promotion"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "header:Precedence"
+          ],
+          "confidence": 0.4
+        }
+      ]
+    },
+    "unclassified": {
+      "title": "❓ Unclassified (Review Needed)",
+      "count": 6,
+      "emails": [
+        {
+          "id": "1a2662794e223791",
+          "thread_id": "1a2662794e223791",
+          "sender": "hello@info.grammarly.com",
+          "subject": "Welcome to Grammarly Pro 🎉",
+          "snippet": "Learn about your free trial. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+          "date": "Fri, 11 Dec 2026 17:29:58 +0000",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a26622fd02019e9",
+          "thread_id": "1a26622fd02019e9",
+          "sender": "assistenza@paypal.it",
+          "subject": "Paga in modo ancora più rapido sui dispositivi affidabili",
+          "snippet": "Riccardo Elleni, ora puoi pagare più velocemente con PayPal. Ciao Riccardo Elleni Abbiamo velocizzato la procedura di pagamento con PayPal Desktop Chrome Windows 11 Poiché riconosciamo questo",
+          "date": "Fri, 11 Dec 2026 09:24:57 -0800",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a265fb519fa6fc0",
+          "thread_id": "1a265fb519fa6fc0",
+          "sender": "info@trading212.com",
+          "subject": "📝 We are updating our terms",
+          "snippet": "Hi Riccardo! We&#39;re updating our terms. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+          "date": "Fri, 11 Dec 2026 16:41:36 +0000 (UTC)",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a265759d7dc293b",
+          "thread_id": "1a265759d7dc293b",
+          "sender": "italo@mailing.italotreno.it",
+          "subject": "Metti un viaggio sotto l’albero! Parti con gli sconti di Italo dal -10% al -20%.",
+          "snippet": "Scopri le novità di Italo! Sconti dal -10% al -20%, Concorso Italo Più e Italo RedCarpet. Leggi la newsletter online CODICE ITALO PIÙ: 12057608 Metti un viaggio sotto l&#39;albero! Parti con gli scont",
+          "date": "Fri, 11 Dec 2026 15:15:33 +0100",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a26542706895b6f",
+          "thread_id": "1a26542706895b6f",
+          "sender": "no-reply@revolut.com",
+          "subject": "Your local bank account is waiting for you 🇮🇹",
+          "snippet": "Get your Italian account today Experience smoother, faster payments with a local bank account Get my Italian account Hi Riccardo, We just wanted to remind you that with a local bank account, you can",
+          "date": "Fri, 11 Dec 2026 13:19:42 +0000",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2653565e7ee747",
+          "thread_id": "1a2653565e7ee747",
+          "sender": "noreply@send.toget4u.com",
+          "subject": "C'è un'offerta di lavoro per te",
+          "snippet": "ToGet4U PEOPLE YOU NEED CANDIDATURE Nuova offerta di lavoro! 📩 Ciao Riccardo Elleni, Potrebbe interessarti questa offerta di lavoro: FACCHINI X EVENTO - TORINO (O26-15350). 📍 LOCALITÀ Torino",
+          "date": "Fri, 11 Dec 2026 13:05:27 +0000",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        }
+      ]
+    }
+  },
+  "last_updated": "2026-12-12T00:22:22.555622Z"
+}
