@@ -334,5 +334,19 @@
       "status": "success"
     },
     "error": ""
+  },
+  {
+    "timestamp": "2026-12-18T13:44:50.145594Z",
+    "status": "success",
+    "stats": {
+      "started_at": "2026-12-18T13:44:15.308567Z",
+      "total_fetched": 50,
+      "total_classified": 41,
+      "labels_applied": 41,
+      "errors": [],
+      "finished_at": "2026-12-18T13:44:50.145430Z",
+      "status": "success"
+    },
+    "error": ""
   }
 ]
