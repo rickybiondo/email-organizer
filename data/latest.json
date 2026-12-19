@@ -1,0 +1,897 @@
+{
+  "briefing": {
+    "date": "2026-12-19",
+    "generated_at": "2026-12-19T13:03:35.215700Z",
+    "summary": {
+      "total_processed": 50,
+      "total_classified": 30,
+      "new_labels_applied": 30,
+      "label_distribution": {
+        "Auto/Newsletter": 20,
+        "Auto/Promotion": 4,
+        "Auto/Unclassified": 9,
+        "Auto/Important": 2
+      }
+    },
+    "sections": {
+      "important": {
+        "title": "⭐ Important",
+        "count": 2,
+        "emails": [
+          {
+            "id": "1a28d69804b09a9c",
+            "thread_id": "1a28d69804b09a9c",
+            "sender": "newsletter@news.veepee.fr",
+            "subject": "Aujourd'hui : Levi's® - Homme & Unisex, Hexagone MMA billetterie sport, Oakley et 22 autres ventes sur Veepee",
+            "snippet": "25 nouvelles ventes aujourd&#39;hui sur Veepee. ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌",
+            "date": "Sat, 19 Dec 2026 08:27:08 +0000",
+            "labels": [
+              "Auto/Important",
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "keyword:subject:['invoice', 'receipt', 'bill', 'payment', 'due']"
+            ],
+            "confidence": 0.4
+          },
+          {
+            "id": "1a28c90b2d4eb8f6",
+            "thread_id": "1a28c90b2d4eb8f6",
+            "sender": "payments-update@amazon.it",
+            "subject": "Amazon.it - Payment for your product will process soon",
+            "snippet": "Amazon Amazon Amazon Monthly Payments You have an upcoming payment, Riccardo The payment for your product is due on 24/12/2026. We will begin processing payment for your product on this date. We remin",
+            "date": "Sat, 19 Dec 2026 04:30:22 +0000",
+            "labels": [
+              "Auto/Important"
+            ],
+            "matched_rules": [
+              "keyword:subject:['invoice', 'receipt', 'bill', 'payment', 'due']"
+            ],
+            "confidence": 0.2
+          }
+        ]
+      },
+      "work": {
+        "title": "💼 Work",
+        "count": 0,
+        "emails": []
+      },
+      "personal": {
+        "title": "👤 Personal",
+        "count": 0,
+        "emails": []
+      },
+      "newsletter": {
+        "title": "📰 Newsletters",
+        "count": 20,
+        "emails": [
+          {
+            "id": "1a28dd20f462d88e",
+            "thread_id": "1a28dd20f462d88e",
+            "sender": "news@info.thefork.it",
+            "subject": "[ULTIME ORE] I tuoi 25€ di sconto stanno per scadere",
+            "snippet": "Offerta valida fino a domenica inclusa ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿",
+            "date": "Sat, 19 Dec 2026 10:21:23 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a28dc6c98a61dab",
+            "thread_id": "1a28dc6c98a61dab",
+            "sender": "noreplybpgo@bkk.hu",
+            "subject": "Thank you for travelling with us in 2026!",
+            "snippet": "Dear Riccardo Elleni, Thank you for choosing public transport and BudapestGO again in 2026! This year, we&#39;ve continued to work to make it easier, quicker and more convenient for you to get to wher",
+            "date": "Fri, 18 Dec 2026 08:51:35 +0100",
+            "labels": [
+              "Auto/Newsletter",
+              "Auto/Promotion"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "header:Precedence"
+            ],
+            "confidence": 0.4
+          },
+          {
+            "id": "1a28db8dbdb7f799",
+            "thread_id": "1a28db8dbdb7f799",
+            "sender": "temu@eu.temuemail.com",
+            "subject": "Please accept: 19,99€ Offer",
+            "snippet": "Your loyalty has paid off! Please accept it &gt; ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌",
+            "date": "Sat, 19 Dec 2026 09:53:51 +0000 (UTC)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a28da3925b8a557",
+            "thread_id": "1a28da3925b8a557",
+            "sender": "news@communication.vivaticket.com",
+            "subject": "Vivacard: Il regalo perfetto per ogni occasione",
+            "snippet": "Niente pacchi in ritardo: regala lo spettacolo con VivaCard ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ",
+            "date": "Sat, 19 Dec 2026 10:29:06 +0100 (CET)",
+            "labels": [
+              "Auto/Newsletter",
+              "Auto/Promotion"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "header:Precedence"
+            ],
+            "confidence": 0.4
+          },
+          {
+            "id": "1a28d87b5e6cd0f6",
+            "thread_id": "1a28d87b5e6cd0f6",
+            "sender": "no-reply@danjohn.com",
+            "subject": "Dress code festivo: Il look giusto",
+            "snippet": "Tre occasioni, tre outfit ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+            "date": "Sat, 19 Dec 2026 09:00:09 +0000 (UTC)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a28d76ba9e0a2c0",
+            "thread_id": "1a28d76ba9e0a2c0",
+            "sender": "jobalerts-noreply@linkedin.com",
+            "subject": "Coca-Cola HBC is hiring: Environment Internship",
+            "snippet": "Hi Riccardo, Coca-Cola HBC is hiring for a Environment Internship role. This is based on your alert for “Red bull”. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+            "date": "Sat, 19 Dec 2026 08:41:38 +0000 (GMT)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a28d69804b09a9c",
+            "thread_id": "1a28d69804b09a9c",
+            "sender": "newsletter@news.veepee.fr",
+            "subject": "Aujourd'hui : Levi's® - Homme & Unisex, Hexagone MMA billetterie sport, Oakley et 22 autres ventes sur Veepee",
+            "snippet": "25 nouvelles ventes aujourd&#39;hui sur Veepee. ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌",
+            "date": "Sat, 19 Dec 2026 08:27:08 +0000",
+            "labels": [
+              "Auto/Important",
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "keyword:subject:['invoice', 'receipt', 'bill', 'payment', 'due']"
+            ],
+            "confidence": 0.4
+          },
+          {
+            "id": "1a28d6107eaf599e",
+            "thread_id": "1a28d6107eaf599e",
+            "sender": "info@ovs-email.com",
+            "subject": "Il tuo look per la notte più speciale ✨",
+            "snippet": "Il conto alla rovescia inizia dal look giusto. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+            "date": "Sat, 19 Dec 2026 02:11:04 -0600",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a28d5fbb98c7056",
+            "thread_id": "1a28d5fbb98c7056",
+            "sender": "hello@newsl.smartbox.com",
+            "subject": "Fino al -30%: i regali di Natale che ricorderanno",
+            "snippet": "È arrivato il momento regali più atteso dell&#39;anno ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
+            "date": "19 Dec 2026 08:15:54 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a28b9836b22f07a",
+            "thread_id": "1a28b9836b22f07a",
+            "sender": "news@startupgeeks.it",
+            "subject": "Le nostre email, le tue regole",
+            "snippet": "Aggiornamento Informativa Privacy e Pixel di Tracciamento ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+            "date": "Sat, 19 Dec 2026 00:58:51 +0100",
+            "labels": [
+              "Auto/Newsletter",
+              "Auto/Promotion"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "header:Precedence"
+            ],
+            "confidence": 0.4
+          }
+        ]
+      },
+      "promotion": {
+        "title": "🏷️ Promotions",
+        "count": 4,
+        "emails": [
+          {
+            "id": "1a28dc6c98a61dab",
+            "thread_id": "1a28dc6c98a61dab",
+            "sender": "noreplybpgo@bkk.hu",
+            "subject": "Thank you for travelling with us in 2026!",
+            "snippet": "Dear Riccardo Elleni, Thank you for choosing public transport and BudapestGO again in 2026! This year, we&#39;ve continued to work to make it easier, quicker and more convenient for you to get to wher",
+            "date": "Fri, 18 Dec 2026 08:51:35 +0100",
+            "labels": [
+              "Auto/Newsletter",
+              "Auto/Promotion"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "header:Precedence"
+            ],
+            "confidence": 0.4
+          },
+          {
+            "id": "1a28da3925b8a557",
+            "thread_id": "1a28da3925b8a557",
+            "sender": "news@communication.vivaticket.com",
+            "subject": "Vivacard: Il regalo perfetto per ogni occasione",
+            "snippet": "Niente pacchi in ritardo: regala lo spettacolo con VivaCard ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ",
+            "date": "Sat, 19 Dec 2026 10:29:06 +0100 (CET)",
+            "labels": [
+              "Auto/Newsletter",
+              "Auto/Promotion"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "header:Precedence"
+            ],
+            "confidence": 0.4
+          },
+          {
+            "id": "1a28b9836b22f07a",
+            "thread_id": "1a28b9836b22f07a",
+            "sender": "news@startupgeeks.it",
+            "subject": "Le nostre email, le tue regole",
+            "snippet": "Aggiornamento Informativa Privacy e Pixel di Tracciamento ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+            "date": "Sat, 19 Dec 2026 00:58:51 +0100",
+            "labels": [
+              "Auto/Newsletter",
+              "Auto/Promotion"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "header:Precedence"
+            ],
+            "confidence": 0.4
+          },
+          {
+            "id": "1a289e5223571e8b",
+            "thread_id": "1a289e5223571e8b",
+            "sender": "alessio@startupgeeks.it",
+            "subject": "Ti hanno detto tutti «bella idea»?",
+            "snippet": "Prima di spenderci la tredicesima, c&#39;è una domanda da farsi. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+            "date": "Fri, 18 Dec 2026 17:03:41 +0100",
+            "labels": [
+              "Auto/Newsletter",
+              "Auto/Promotion"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe",
+              "header:Precedence"
+            ],
+            "confidence": 0.4
+          }
+        ]
+      },
+      "unclassified": {
+        "title": "❓ Unclassified (Review Needed)",
+        "count": 9,
+        "emails": [
+          {
+            "id": "1a28dc4f3c00dd5e",
+            "thread_id": "1a28dc4f3c00dd5e",
+            "sender": "shipment-tracking@amazon.it",
+            "subject": "Out for delivery: ‘WE CAN RACE Cofanetto Prost...’",
+            "snippet": "Out for delivery: &#39;WE CAN RACE Cofanetto Prost...&#39;͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ",
+            "date": "Sat, 19 Dec 2026 10:07:04 +0000",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a28dacae5aedab5",
+            "thread_id": "1a28da2519acbb46",
+            "sender": "riccardooelleni@gmail.com",
+            "subject": "Re: prompt agente",
+            "snippet": "ti amo Il giorno sab 19 dic 2026 alle ore 10:29 Michela Fregonese &lt;michela.fregonese1@gmail.com&gt; ha scritto: sto scrivendo un essay per un progetto per il corso di ecotoxicology. leggi",
+            "date": "Sat, 19 Dec 2026 10:40:43 +0100",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a28da2519acbb46",
+            "thread_id": "1a28da2519acbb46",
+            "sender": "michela.fregonese1@gmail.com",
+            "subject": "prompt agente",
+            "snippet": "sto scrivendo un essay per un progetto per il corso di ecotoxicology. leggi attentamente il pdf allegato per capire quali sono le indicazioni per redigere l&#39;essay, come verrà valutato, quanto deve",
+            "date": "Sat, 19 Dec 2026 10:28:59 +0100",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a28b17ec1aee002",
+            "thread_id": "1a28b17ec1aee002",
+            "sender": "do_not_reply@email.apple.com",
+            "subject": "You will be charged for your iCloud+ plan in 7 days",
+            "snippet": "Dear Riccardo Elleni, This is a reminder that your 50 GB storage plan automatically renews monthly for 0,99 € starting 2026-12-26 05:53:55 America/Los_Angeles until cancelled. To avoid being charged,",
+            "date": "Fri, 18 Dec 2026 21:38:50 +0000 (GMT)",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a28b00b54aa9fa6",
+            "thread_id": "1a28b00b54aa9fa6",
+            "sender": "conferma-spedizione@amazon.it",
+            "subject": "Dispatched: ‘WE CAN RACE Cofanetto Prost...’",
+            "snippet": "Dispatched: &#39;WE CAN RACE Cofanetto Prost...&#39;͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ",
+            "date": "Fri, 18 Dec 2026 21:13:28 +0000",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a28a04e6e5a2508",
+            "thread_id": "1a27e2e22b4a7323",
+            "sender": "giorgia_marini@carraro.com",
+            "subject": "R: Carraro Group - Feedback finale",
+            "snippet": "Buon pomeriggio Riccardo, Ti condivido la descrizione del progetto di stage. Resto a disposizione. Saluti, Giorgia Marini ​​ Da: Riccardo Elleni &lt;riccardooelleni@gmail.com&gt; Inviato: mercoledì 16",
+            "date": "Fri, 18 Dec 2026 16:38:20 +0000",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a289c0787f4a784",
+            "thread_id": "1a289c0787f4a784",
+            "sender": "conferma-ordine@amazon.it",
+            "subject": "Ordered: ‘WE CAN RACE Cofanetto Prost...’",
+            "snippet": "Ordered: &#39;WE CAN RACE Cofanetto Prost...&#39;͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌",
+            "date": "Fri, 18 Dec 2026 15:23:41 +0000",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a28979d886f9cef",
+            "thread_id": "1a28979d886f9cef",
+            "sender": "notifications@recruiter.sika.com",
+            "subject": "Thanks for applying at Sika",
+            "snippet": "​​​​​​​​​​ Dear Riccardo , Thank you for your interest in the Technical Department Intern position at Sika . Unfortunately, we are unable to offer you a role at this time. I&#39;m sorry it didn&#39;t",
+            "date": "Fri, 18 Dec 2026 14:06:33 +0000 (UTC)",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a28965f54eb60ad",
+            "thread_id": "1a28965f54eb60ad",
+            "sender": "riccardooelleni@gmail.com",
+            "subject": "📧 Daily Email Briefing - 2026-12-18",
+            "snippet": "📧 Daily Email Briefing 2026-12-18 50 Processed 41 Classified 41 Labels Applied 3 Active Labels 📰 Newsletters 36 emails posta@news.betsson.it 📣 RICCARDO, 100€ di Bonus Sport solo per te! Un Bonus solo",
+            "date": "Fri, 18 Dec 2026 05:44:49 -0800",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          }
+        ]
+      }
+    },
+    "stats": {
+      "started_at": "2026-12-19T13:03:00.209183Z",
+      "total_fetched": 50,
+      "total_classified": 30,
+      "labels_applied": 30,
+      "errors": []
+    }
+  },
+  "chart_data": {
+    "labels": [
+      "Auto/Newsletter",
+      "Auto/Promotion",
+      "Auto/Unclassified",
+      "Auto/Important"
+    ],
+    "values": [
+      20,
+      4,
+      9,
+      2
+    ]
+  },
+  "sections": {
+    "important": {
+      "title": "⭐ Important",
+      "count": 2,
+      "emails": [
+        {
+          "id": "1a28d69804b09a9c",
+          "thread_id": "1a28d69804b09a9c",
+          "sender": "newsletter@news.veepee.fr",
+          "subject": "Aujourd'hui : Levi's® - Homme & Unisex, Hexagone MMA billetterie sport, Oakley et 22 autres ventes sur Veepee",
+          "snippet": "25 nouvelles ventes aujourd&#39;hui sur Veepee. ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌",
+          "date": "Sat, 19 Dec 2026 08:27:08 +0000",
+          "labels": [
+            "Auto/Important",
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "keyword:subject:['invoice', 'receipt', 'bill', 'payment', 'due']"
+          ],
+          "confidence": 0.4
+        },
+        {
+          "id": "1a28c90b2d4eb8f6",
+          "thread_id": "1a28c90b2d4eb8f6",
+          "sender": "payments-update@amazon.it",
+          "subject": "Amazon.it - Payment for your product will process soon",
+          "snippet": "Amazon Amazon Amazon Monthly Payments You have an upcoming payment, Riccardo The payment for your product is due on 24/12/2026. We will begin processing payment for your product on this date. We remin",
+          "date": "Sat, 19 Dec 2026 04:30:22 +0000",
+          "labels": [
+            "Auto/Important"
+          ],
+          "matched_rules": [
+            "keyword:subject:['invoice', 'receipt', 'bill', 'payment', 'due']"
+          ],
+          "confidence": 0.2
+        }
+      ]
+    },
+    "work": {
+      "title": "💼 Work",
+      "count": 0,
+      "emails": []
+    },
+    "personal": {
+      "title": "👤 Personal",
+      "count": 0,
+      "emails": []
+    },
+    "newsletter": {
+      "title": "📰 Newsletters",
+      "count": 20,
+      "emails": [
+        {
+          "id": "1a28dd20f462d88e",
+          "thread_id": "1a28dd20f462d88e",
+          "sender": "news@info.thefork.it",
+          "subject": "[ULTIME ORE] I tuoi 25€ di sconto stanno per scadere",
+          "snippet": "Offerta valida fino a domenica inclusa ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿",
+          "date": "Sat, 19 Dec 2026 10:21:23 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a28dc6c98a61dab",
+          "thread_id": "1a28dc6c98a61dab",
+          "sender": "noreplybpgo@bkk.hu",
+          "subject": "Thank you for travelling with us in 2026!",
+          "snippet": "Dear Riccardo Elleni, Thank you for choosing public transport and BudapestGO again in 2026! This year, we&#39;ve continued to work to make it easier, quicker and more convenient for you to get to wher",
+          "date": "Fri, 18 Dec 2026 08:51:35 +0100",
+          "labels": [
+            "Auto/Newsletter",
+            "Auto/Promotion"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "header:Precedence"
+          ],
+          "confidence": 0.4
+        },
+        {
+          "id": "1a28db8dbdb7f799",
+          "thread_id": "1a28db8dbdb7f799",
+          "sender": "temu@eu.temuemail.com",
+          "subject": "Please accept: 19,99€ Offer",
+          "snippet": "Your loyalty has paid off! Please accept it &gt; ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌",
+          "date": "Sat, 19 Dec 2026 09:53:51 +0000 (UTC)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a28da3925b8a557",
+          "thread_id": "1a28da3925b8a557",
+          "sender": "news@communication.vivaticket.com",
+          "subject": "Vivacard: Il regalo perfetto per ogni occasione",
+          "snippet": "Niente pacchi in ritardo: regala lo spettacolo con VivaCard ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ",
+          "date": "Sat, 19 Dec 2026 10:29:06 +0100 (CET)",
+          "labels": [
+            "Auto/Newsletter",
+            "Auto/Promotion"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "header:Precedence"
+          ],
+          "confidence": 0.4
+        },
+        {
+          "id": "1a28d87b5e6cd0f6",
+          "thread_id": "1a28d87b5e6cd0f6",
+          "sender": "no-reply@danjohn.com",
+          "subject": "Dress code festivo: Il look giusto",
+          "snippet": "Tre occasioni, tre outfit ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+          "date": "Sat, 19 Dec 2026 09:00:09 +0000 (UTC)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a28d76ba9e0a2c0",
+          "thread_id": "1a28d76ba9e0a2c0",
+          "sender": "jobalerts-noreply@linkedin.com",
+          "subject": "Coca-Cola HBC is hiring: Environment Internship",
+          "snippet": "Hi Riccardo, Coca-Cola HBC is hiring for a Environment Internship role. This is based on your alert for “Red bull”. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+          "date": "Sat, 19 Dec 2026 08:41:38 +0000 (GMT)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a28d69804b09a9c",
+          "thread_id": "1a28d69804b09a9c",
+          "sender": "newsletter@news.veepee.fr",
+          "subject": "Aujourd'hui : Levi's® - Homme & Unisex, Hexagone MMA billetterie sport, Oakley et 22 autres ventes sur Veepee",
+          "snippet": "25 nouvelles ventes aujourd&#39;hui sur Veepee. ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌",
+          "date": "Sat, 19 Dec 2026 08:27:08 +0000",
+          "labels": [
+            "Auto/Important",
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "keyword:subject:['invoice', 'receipt', 'bill', 'payment', 'due']"
+          ],
+          "confidence": 0.4
+        },
+        {
+          "id": "1a28d6107eaf599e",
+          "thread_id": "1a28d6107eaf599e",
+          "sender": "info@ovs-email.com",
+          "subject": "Il tuo look per la notte più speciale ✨",
+          "snippet": "Il conto alla rovescia inizia dal look giusto. ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+          "date": "Sat, 19 Dec 2026 02:11:04 -0600",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a28d5fbb98c7056",
+          "thread_id": "1a28d5fbb98c7056",
+          "sender": "hello@newsl.smartbox.com",
+          "subject": "Fino al -30%: i regali di Natale che ricorderanno",
+          "snippet": "È arrivato il momento regali più atteso dell&#39;anno ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌",
+          "date": "19 Dec 2026 08:15:54 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a28b9836b22f07a",
+          "thread_id": "1a28b9836b22f07a",
+          "sender": "news@startupgeeks.it",
+          "subject": "Le nostre email, le tue regole",
+          "snippet": "Aggiornamento Informativa Privacy e Pixel di Tracciamento ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+          "date": "Sat, 19 Dec 2026 00:58:51 +0100",
+          "labels": [
+            "Auto/Newsletter",
+            "Auto/Promotion"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "header:Precedence"
+          ],
+          "confidence": 0.4
+        }
+      ]
+    },
+    "promotion": {
+      "title": "🏷️ Promotions",
+      "count": 4,
+      "emails": [
+        {
+          "id": "1a28dc6c98a61dab",
+          "thread_id": "1a28dc6c98a61dab",
+          "sender": "noreplybpgo@bkk.hu",
+          "subject": "Thank you for travelling with us in 2026!",
+          "snippet": "Dear Riccardo Elleni, Thank you for choosing public transport and BudapestGO again in 2026! This year, we&#39;ve continued to work to make it easier, quicker and more convenient for you to get to wher",
+          "date": "Fri, 18 Dec 2026 08:51:35 +0100",
+          "labels": [
+            "Auto/Newsletter",
+            "Auto/Promotion"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "header:Precedence"
+          ],
+          "confidence": 0.4
+        },
+        {
+          "id": "1a28da3925b8a557",
+          "thread_id": "1a28da3925b8a557",
+          "sender": "news@communication.vivaticket.com",
+          "subject": "Vivacard: Il regalo perfetto per ogni occasione",
+          "snippet": "Niente pacchi in ritardo: regala lo spettacolo con VivaCard ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ",
+          "date": "Sat, 19 Dec 2026 10:29:06 +0100 (CET)",
+          "labels": [
+            "Auto/Newsletter",
+            "Auto/Promotion"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "header:Precedence"
+          ],
+          "confidence": 0.4
+        },
+        {
+          "id": "1a28b9836b22f07a",
+          "thread_id": "1a28b9836b22f07a",
+          "sender": "news@startupgeeks.it",
+          "subject": "Le nostre email, le tue regole",
+          "snippet": "Aggiornamento Informativa Privacy e Pixel di Tracciamento ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+          "date": "Sat, 19 Dec 2026 00:58:51 +0100",
+          "labels": [
+            "Auto/Newsletter",
+            "Auto/Promotion"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "header:Precedence"
+          ],
+          "confidence": 0.4
+        },
+        {
+          "id": "1a289e5223571e8b",
+          "thread_id": "1a289e5223571e8b",
+          "sender": "alessio@startupgeeks.it",
+          "subject": "Ti hanno detto tutti «bella idea»?",
+          "snippet": "Prima di spenderci la tredicesima, c&#39;è una domanda da farsi. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+          "date": "Fri, 18 Dec 2026 17:03:41 +0100",
+          "labels": [
+            "Auto/Newsletter",
+            "Auto/Promotion"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe",
+            "header:Precedence"
+          ],
+          "confidence": 0.4
+        }
+      ]
+    },
+    "unclassified": {
+      "title": "❓ Unclassified (Review Needed)",
+      "count": 9,
+      "emails": [
+        {
+          "id": "1a28dc4f3c00dd5e",
+          "thread_id": "1a28dc4f3c00dd5e",
+          "sender": "shipment-tracking@amazon.it",
+          "subject": "Out for delivery: ‘WE CAN RACE Cofanetto Prost...’",
+          "snippet": "Out for delivery: &#39;WE CAN RACE Cofanetto Prost...&#39;͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ",
+          "date": "Sat, 19 Dec 2026 10:07:04 +0000",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a28dacae5aedab5",
+          "thread_id": "1a28da2519acbb46",
+          "sender": "riccardooelleni@gmail.com",
+          "subject": "Re: prompt agente",
+          "snippet": "ti amo Il giorno sab 19 dic 2026 alle ore 10:29 Michela Fregonese &lt;michela.fregonese1@gmail.com&gt; ha scritto: sto scrivendo un essay per un progetto per il corso di ecotoxicology. leggi",
+          "date": "Sat, 19 Dec 2026 10:40:43 +0100",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a28da2519acbb46",
+          "thread_id": "1a28da2519acbb46",
+          "sender": "michela.fregonese1@gmail.com",
+          "subject": "prompt agente",
+          "snippet": "sto scrivendo un essay per un progetto per il corso di ecotoxicology. leggi attentamente il pdf allegato per capire quali sono le indicazioni per redigere l&#39;essay, come verrà valutato, quanto deve",
+          "date": "Sat, 19 Dec 2026 10:28:59 +0100",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a28b17ec1aee002",
+          "thread_id": "1a28b17ec1aee002",
+          "sender": "do_not_reply@email.apple.com",
+          "subject": "You will be charged for your iCloud+ plan in 7 days",
+          "snippet": "Dear Riccardo Elleni, This is a reminder that your 50 GB storage plan automatically renews monthly for 0,99 € starting 2026-12-26 05:53:55 America/Los_Angeles until cancelled. To avoid being charged,",
+          "date": "Fri, 18 Dec 2026 21:38:50 +0000 (GMT)",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a28b00b54aa9fa6",
+          "thread_id": "1a28b00b54aa9fa6",
+          "sender": "conferma-spedizione@amazon.it",
+          "subject": "Dispatched: ‘WE CAN RACE Cofanetto Prost...’",
+          "snippet": "Dispatched: &#39;WE CAN RACE Cofanetto Prost...&#39;͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ",
+          "date": "Fri, 18 Dec 2026 21:13:28 +0000",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a28a04e6e5a2508",
+          "thread_id": "1a27e2e22b4a7323",
+          "sender": "giorgia_marini@carraro.com",
+          "subject": "R: Carraro Group - Feedback finale",
+          "snippet": "Buon pomeriggio Riccardo, Ti condivido la descrizione del progetto di stage. Resto a disposizione. Saluti, Giorgia Marini ​​ Da: Riccardo Elleni &lt;riccardooelleni@gmail.com&gt; Inviato: mercoledì 16",
+          "date": "Fri, 18 Dec 2026 16:38:20 +0000",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a289c0787f4a784",
+          "thread_id": "1a289c0787f4a784",
+          "sender": "conferma-ordine@amazon.it",
+          "subject": "Ordered: ‘WE CAN RACE Cofanetto Prost...’",
+          "snippet": "Ordered: &#39;WE CAN RACE Cofanetto Prost...&#39;͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌",
+          "date": "Fri, 18 Dec 2026 15:23:41 +0000",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a28979d886f9cef",
+          "thread_id": "1a28979d886f9cef",
+          "sender": "notifications@recruiter.sika.com",
+          "subject": "Thanks for applying at Sika",
+          "snippet": "​​​​​​​​​​ Dear Riccardo , Thank you for your interest in the Technical Department Intern position at Sika . Unfortunately, we are unable to offer you a role at this time. I&#39;m sorry it didn&#39;t",
+          "date": "Fri, 18 Dec 2026 14:06:33 +0000 (UTC)",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a28965f54eb60ad",
+          "thread_id": "1a28965f54eb60ad",
+          "sender": "riccardooelleni@gmail.com",
+          "subject": "📧 Daily Email Briefing - 2026-12-18",
+          "snippet": "📧 Daily Email Briefing 2026-12-18 50 Processed 41 Classified 41 Labels Applied 3 Active Labels 📰 Newsletters 36 emails posta@news.betsson.it 📣 RICCARDO, 100€ di Bonus Sport solo per te! Un Bonus solo",
+          "date": "Fri, 18 Dec 2026 05:44:49 -0800",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        }
+      ]
+    }
+  },
+  "last_updated": "2026-12-19T13:03:35.216387Z"
+}
