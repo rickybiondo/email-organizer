@@ -404,5 +404,19 @@
       "status": "success"
     },
     "error": ""
+  },
+  {
+    "timestamp": "2026-12-23T14:45:27.913435Z",
+    "status": "success",
+    "stats": {
+      "started_at": "2026-12-23T14:44:53.886574Z",
+      "total_fetched": 50,
+      "total_classified": 42,
+      "labels_applied": 42,
+      "errors": [],
+      "finished_at": "2026-12-23T14:45:27.913205Z",
+      "status": "success"
+    },
+    "error": ""
   }
 ]
