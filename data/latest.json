@@ -1,0 +1,521 @@
+{
+  "briefing": {
+    "date": "2026-12-25",
+    "generated_at": "2026-12-25T14:39:01.087055Z",
+    "summary": {
+      "total_processed": 50,
+      "total_classified": 26,
+      "new_labels_applied": 26,
+      "label_distribution": {
+        "Auto/Newsletter": 22,
+        "Auto/Unclassified": 4
+      }
+    },
+    "sections": {
+      "important": {
+        "title": "⭐ Important",
+        "count": 0,
+        "emails": []
+      },
+      "work": {
+        "title": "💼 Work",
+        "count": 0,
+        "emails": []
+      },
+      "personal": {
+        "title": "👤 Personal",
+        "count": 0,
+        "emails": []
+      },
+      "newsletter": {
+        "title": "📰 Newsletters",
+        "count": 22,
+        "emails": [
+          {
+            "id": "1a2ad54f98d7d445",
+            "thread_id": "1a2ad54f98d7d445",
+            "sender": "info@members.netflix.com",
+            "subject": "Kids update: Recap for Kids",
+            "snippet": "Plus recommendations we think they&#39;ll enjoy. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+            "date": "Fri, 25 Dec 2026 13:12:36 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2ad49e3b8513d9",
+            "thread_id": "1a2ad49e3b8513d9",
+            "sender": "info@mail-planetwin365.it",
+            "subject": "🎁🎄Ti auguriamo Buone Feste!",
+            "snippet": "Grazie per averci scelto: è stato un anno di tanti momenti vissuti insieme ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+            "date": "Fri, 25 Dec 2026 13:00:00 +0000 (UTC)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2ad4512bfc937d",
+            "thread_id": "1a2ac7f081cd685e",
+            "sender": "disney@mail.disney.it",
+            "subject": "Buon Natale ⭐️",
+            "snippet": "Tanti auguri da Disney. Non riesci a visualizzare le immagini? Guarda online Disney Disney DISNEY+ SHOP FILM PARCHI Disney Rendi Magiche le Feste 20% di sconto TTL3-L6MM-FZ53-GBB7 Termina il 1°",
+            "date": "Fri, 25 Dec 2026 06:45:42 -0600",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2ad3d9dcd42cdb",
+            "thread_id": "1a2ad3d9dcd42cdb",
+            "sender": "jobs-noreply@linkedin.com",
+            "subject": "Alstom is hiring a Manufacturing Engineer",
+            "snippet": "Alstom Manufacturing Engineer role and more ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+            "date": "Fri, 25 Dec 2026 12:47:05 +0000 (GMT)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2ad1a2a8da6e19",
+            "thread_id": "1a2ad1a2a8da6e19",
+            "sender": "lottomatica@giochi.lottomatica.it",
+            "subject": "🎄Buone Feste da Lottomatica!",
+            "snippet": "È stato un anno pieno di emozioni: grazie per averlo condiviso con noi ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+            "date": "Fri, 25 Dec 2026 12:00:00 +0000 (UTC)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2ace532f63ac1b",
+            "thread_id": "1a2ace532f63ac1b",
+            "sender": "goldbet@giochi.goldbet.it",
+            "subject": "✨Un Natale speciale merita auguri speciali!",
+            "snippet": "Grazie per averci scelto e per aver reso quest&#39;anno indimenticabile insieme a noi ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ",
+            "date": "Fri, 25 Dec 2026 11:00:00 +0000 (UTC)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2acd75d1d4b5df",
+            "thread_id": "1a2acd75d1d4b5df",
+            "sender": "noreply@travel.mail.flixbus.com",
+            "subject": "One last gift from SlayBus: 10% off 🎁",
+            "snippet": "A little something for your first trip of 2027.͏‌ ͏‌ ͏ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏",
+            "date": "Fri, 25 Dec 2026 10:55:24 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2accac1e894824",
+            "thread_id": "1a2accac1e894824",
+            "sender": "jobalerts-noreply@linkedin.com",
+            "subject": "Centro Software ERP Operations Consultant : starting at €32K/year",
+            "snippet": "Hi Riccardo, Centro Software is hiring for a ERP Operations Consultant role. This is based on your alert for “Consulente associato”. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+            "date": "Fri, 25 Dec 2026 10:41:38 +0000 (GMT)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2acbcbc9d5504c",
+            "thread_id": "1a2acbcbc9d5504c",
+            "sender": "news@info.thefork.it",
+            "subject": "Riccardo, per te 20€ di sconto",
+            "snippet": "Prenota il tuo ristorante! ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿",
+            "date": "Fri, 25 Dec 2026 10:26:19 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2acb34264b6a89",
+            "thread_id": "1a2acb34264b6a89",
+            "sender": "bulk_it@email.bulk.com",
+            "subject": "Fai la scelta giusta, scegli Clear",
+            "snippet": "Assicurati 18 g di proteine in una bevanda rinfrescante ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ",
+            "date": "Fri, 25 Dec 2026 11:09:42 +0100",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          }
+        ]
+      },
+      "promotion": {
+        "title": "🏷️ Promotions",
+        "count": 0,
+        "emails": []
+      },
+      "unclassified": {
+        "title": "❓ Unclassified (Review Needed)",
+        "count": 4,
+        "emails": [
+          {
+            "id": "1a2a8f3973074236",
+            "thread_id": "1a2a8f346182887f",
+            "sender": "riccardooelleni@gmail.com",
+            "subject": "natale 2026 tuoi genitori stampa please",
+            "snippet": "Cari Gianpaolo, Raffaella e Francesca, Ci tengo a scrivere due parole per voi, che mi avete sempre trattato come parte della vostra famiglia. Ora più che mai, nel momento probabilmente più strano e",
+            "date": "Thu, 24 Dec 2026 17:48:02 +0100",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2a8f31f2d888b4",
+            "thread_id": "1a2a8f2fc1db9b75",
+            "sender": "riccardooelleni@gmail.com",
+            "subject": "natale 2026",
+            "snippet": "Cara Nana, Forse il 2026 è stato l&#39;anno che più mi ha reso insicuro su come gestisco le emozioni. È stato un anno che mi ha messo a dura prova sotto molti aspetti — familiare, accademico e",
+            "date": "Thu, 24 Dec 2026 17:47:32 +0100",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2a8f2c4b6a9a14",
+            "thread_id": "1a2a8f25138f2756",
+            "sender": "riccardooelleni@gmail.com",
+            "subject": "natale 2026",
+            "snippet": "Ciao Alberto, Ti volevo dedicare due parole per quello che sei stato nell&#39;ultimo anno: un anno sicuramente contraddistinto da numerosi avvenimenti, in cui hai saputo essere più che mai parte",
+            "date": "Thu, 24 Dec 2026 17:47:08 +0100",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2a883bd41221bf",
+            "thread_id": "1a2a883bd41221bf",
+            "sender": "riccardooelleni@gmail.com",
+            "subject": "📧 Daily Email Briefing - 2026-12-24",
+            "snippet": "📧 Daily Email Briefing 2026-12-24 50 Processed 34 Classified 34 Labels Applied 4 Active Labels ⭐ Important 1 emails payments-update@amazon.it Amazon.it - Payment for your product was successfully",
+            "date": "Thu, 24 Dec 2026 09:45:35 -0500",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          }
+        ]
+      }
+    },
+    "stats": {
+      "started_at": "2026-12-25T14:38:29.117233Z",
+      "total_fetched": 50,
+      "total_classified": 26,
+      "labels_applied": 26,
+      "errors": []
+    }
+  },
+  "chart_data": {
+    "labels": [
+      "Auto/Newsletter",
+      "Auto/Unclassified"
+    ],
+    "values": [
+      22,
+      4
+    ]
+  },
+  "sections": {
+    "important": {
+      "title": "⭐ Important",
+      "count": 0,
+      "emails": []
+    },
+    "work": {
+      "title": "💼 Work",
+      "count": 0,
+      "emails": []
+    },
+    "personal": {
+      "title": "👤 Personal",
+      "count": 0,
+      "emails": []
+    },
+    "newsletter": {
+      "title": "📰 Newsletters",
+      "count": 22,
+      "emails": [
+        {
+          "id": "1a2ad54f98d7d445",
+          "thread_id": "1a2ad54f98d7d445",
+          "sender": "info@members.netflix.com",
+          "subject": "Kids update: Recap for Kids",
+          "snippet": "Plus recommendations we think they&#39;ll enjoy. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+          "date": "Fri, 25 Dec 2026 13:12:36 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2ad49e3b8513d9",
+          "thread_id": "1a2ad49e3b8513d9",
+          "sender": "info@mail-planetwin365.it",
+          "subject": "🎁🎄Ti auguriamo Buone Feste!",
+          "snippet": "Grazie per averci scelto: è stato un anno di tanti momenti vissuti insieme ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+          "date": "Fri, 25 Dec 2026 13:00:00 +0000 (UTC)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2ad4512bfc937d",
+          "thread_id": "1a2ac7f081cd685e",
+          "sender": "disney@mail.disney.it",
+          "subject": "Buon Natale ⭐️",
+          "snippet": "Tanti auguri da Disney. Non riesci a visualizzare le immagini? Guarda online Disney Disney DISNEY+ SHOP FILM PARCHI Disney Rendi Magiche le Feste 20% di sconto TTL3-L6MM-FZ53-GBB7 Termina il 1°",
+          "date": "Fri, 25 Dec 2026 06:45:42 -0600",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2ad3d9dcd42cdb",
+          "thread_id": "1a2ad3d9dcd42cdb",
+          "sender": "jobs-noreply@linkedin.com",
+          "subject": "Alstom is hiring a Manufacturing Engineer",
+          "snippet": "Alstom Manufacturing Engineer role and more ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+          "date": "Fri, 25 Dec 2026 12:47:05 +0000 (GMT)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2ad1a2a8da6e19",
+          "thread_id": "1a2ad1a2a8da6e19",
+          "sender": "lottomatica@giochi.lottomatica.it",
+          "subject": "🎄Buone Feste da Lottomatica!",
+          "snippet": "È stato un anno pieno di emozioni: grazie per averlo condiviso con noi ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+          "date": "Fri, 25 Dec 2026 12:00:00 +0000 (UTC)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2ace532f63ac1b",
+          "thread_id": "1a2ace532f63ac1b",
+          "sender": "goldbet@giochi.goldbet.it",
+          "subject": "✨Un Natale speciale merita auguri speciali!",
+          "snippet": "Grazie per averci scelto e per aver reso quest&#39;anno indimenticabile insieme a noi ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ",
+          "date": "Fri, 25 Dec 2026 11:00:00 +0000 (UTC)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2acd75d1d4b5df",
+          "thread_id": "1a2acd75d1d4b5df",
+          "sender": "noreply@travel.mail.flixbus.com",
+          "subject": "One last gift from SlayBus: 10% off 🎁",
+          "snippet": "A little something for your first trip of 2027.͏‌ ͏‌ ͏ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏ ‌ ͏‌ ͏‌ ͏‌ ͏‌ ͏",
+          "date": "Fri, 25 Dec 2026 10:55:24 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2accac1e894824",
+          "thread_id": "1a2accac1e894824",
+          "sender": "jobalerts-noreply@linkedin.com",
+          "subject": "Centro Software ERP Operations Consultant : starting at €32K/year",
+          "snippet": "Hi Riccardo, Centro Software is hiring for a ERP Operations Consultant role. This is based on your alert for “Consulente associato”. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+          "date": "Fri, 25 Dec 2026 10:41:38 +0000 (GMT)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2acbcbc9d5504c",
+          "thread_id": "1a2acbcbc9d5504c",
+          "sender": "news@info.thefork.it",
+          "subject": "Riccardo, per te 20€ di sconto",
+          "snippet": "Prenota il tuo ristorante! ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿",
+          "date": "Fri, 25 Dec 2026 10:26:19 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2acb34264b6a89",
+          "thread_id": "1a2acb34264b6a89",
+          "sender": "bulk_it@email.bulk.com",
+          "subject": "Fai la scelta giusta, scegli Clear",
+          "snippet": "Assicurati 18 g di proteine in una bevanda rinfrescante ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ",
+          "date": "Fri, 25 Dec 2026 11:09:42 +0100",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        }
+      ]
+    },
+    "promotion": {
+      "title": "🏷️ Promotions",
+      "count": 0,
+      "emails": []
+    },
+    "unclassified": {
+      "title": "❓ Unclassified (Review Needed)",
+      "count": 4,
+      "emails": [
+        {
+          "id": "1a2a8f3973074236",
+          "thread_id": "1a2a8f346182887f",
+          "sender": "riccardooelleni@gmail.com",
+          "subject": "natale 2026 tuoi genitori stampa please",
+          "snippet": "Cari Gianpaolo, Raffaella e Francesca, Ci tengo a scrivere due parole per voi, che mi avete sempre trattato come parte della vostra famiglia. Ora più che mai, nel momento probabilmente più strano e",
+          "date": "Thu, 24 Dec 2026 17:48:02 +0100",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2a8f31f2d888b4",
+          "thread_id": "1a2a8f2fc1db9b75",
+          "sender": "riccardooelleni@gmail.com",
+          "subject": "natale 2026",
+          "snippet": "Cara Nana, Forse il 2026 è stato l&#39;anno che più mi ha reso insicuro su come gestisco le emozioni. È stato un anno che mi ha messo a dura prova sotto molti aspetti — familiare, accademico e",
+          "date": "Thu, 24 Dec 2026 17:47:32 +0100",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2a8f2c4b6a9a14",
+          "thread_id": "1a2a8f25138f2756",
+          "sender": "riccardooelleni@gmail.com",
+          "subject": "natale 2026",
+          "snippet": "Ciao Alberto, Ti volevo dedicare due parole per quello che sei stato nell&#39;ultimo anno: un anno sicuramente contraddistinto da numerosi avvenimenti, in cui hai saputo essere più che mai parte",
+          "date": "Thu, 24 Dec 2026 17:47:08 +0100",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2a883bd41221bf",
+          "thread_id": "1a2a883bd41221bf",
+          "sender": "riccardooelleni@gmail.com",
+          "subject": "📧 Daily Email Briefing - 2026-12-24",
+          "snippet": "📧 Daily Email Briefing 2026-12-24 50 Processed 34 Classified 34 Labels Applied 4 Active Labels ⭐ Important 1 emails payments-update@amazon.it Amazon.it - Payment for your product was successfully",
+          "date": "Thu, 24 Dec 2026 09:45:35 -0500",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        }
+      ]
+    }
+  },
+  "last_updated": "2026-12-25T14:39:01.087618Z"
+}
