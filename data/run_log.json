@@ -530,5 +530,19 @@
       "status": "success"
     },
     "error": ""
+  },
+  {
+    "timestamp": "2027-01-01T15:42:29.025753Z",
+    "status": "success",
+    "stats": {
+      "started_at": "2027-01-01T15:41:56.867308Z",
+      "total_fetched": 50,
+      "total_classified": 21,
+      "labels_applied": 21,
+      "errors": [],
+      "finished_at": "2027-01-01T15:42:29.025539Z",
+      "status": "success"
+    },
+    "error": ""
   }
 ]
