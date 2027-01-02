@@ -544,5 +544,19 @@
       "status": "success"
     },
     "error": ""
+  },
+  {
+    "timestamp": "2027-01-02T14:22:33.131542Z",
+    "status": "success",
+    "stats": {
+      "started_at": "2027-01-02T14:21:57.748958Z",
+      "total_fetched": 50,
+      "total_classified": 23,
+      "labels_applied": 23,
+      "errors": [],
+      "finished_at": "2027-01-02T14:22:33.131296Z",
+      "status": "success"
+    },
+    "error": ""
   }
 ]
