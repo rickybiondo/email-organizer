@@ -1,0 +1,491 @@
+{
+  "briefing": {
+    "date": "2027-01-02",
+    "generated_at": "2027-01-02T14:22:32.691281Z",
+    "summary": {
+      "total_processed": 50,
+      "total_classified": 23,
+      "new_labels_applied": 23,
+      "label_distribution": {
+        "Auto/Newsletter": 20,
+        "Auto/Unclassified": 3
+      }
+    },
+    "sections": {
+      "important": {
+        "title": "⭐ Important",
+        "count": 0,
+        "emails": []
+      },
+      "work": {
+        "title": "💼 Work",
+        "count": 0,
+        "emails": []
+      },
+      "personal": {
+        "title": "👤 Personal",
+        "count": 0,
+        "emails": []
+      },
+      "newsletter": {
+        "title": "📰 Newsletters",
+        "count": 20,
+        "emails": [
+          {
+            "id": "1a2d68de7eb27afc",
+            "thread_id": "1a2d68de7eb27afc",
+            "sender": "no-reply@primevideo.com",
+            "subject": "Le nuove uscite sono pronte per essere guardate",
+            "snippet": "Troviamo il prossimo titolo da guardare ͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌",
+            "date": "Sat, 2 Jan 2027 13:19:13 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2d62f050a191b5",
+            "thread_id": "1a2d62f050a191b5",
+            "sender": "hello@splitwise.com",
+            "subject": "Anna R. ti ha aggiunto al gruppo “Belluno 2026” su Splitwise",
+            "snippet": "Ehi Riki! Anna Rampazzo (anna.rampazzo.03@gmail.com) ti ha appena aggiunto al viaggio di gruppo “Belluno 2026” in Splitwise. Visualizza ora Speriamo che Splitwise ti stia piacendo! Se hai una domanda ",
+            "date": "Sat, 02 Jan 2027 11:35:35 +0000 (UTC)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2d60f4286114a7",
+            "thread_id": "1a2d60f4286114a7",
+            "sender": "no-reply@danjohn.com",
+            "subject": "Exclusive Club: i tuoi sconti iniziano prima",
+            "snippet": "I membri hanno accesso anticipato a sconti fino al 50% ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+            "date": "Sat, 02 Jan 2027 11:00:52 +0000 (UTC)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2d5fd9db026743",
+            "thread_id": "1a2d5fd9db026743",
+            "sender": "jobalerts-noreply@linkedin.com",
+            "subject": "On Premise Sales Analyst Intern at Red Bull",
+            "snippet": "Hi Riccardo, Red Bull is hiring for a On Premise Sales Analyst Intern role. This is based on your alert for “Red bull”. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+            "date": "Sat, 2 Jan 2027 10:41:37 +0000 (GMT)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2d5ec826e1de17",
+            "thread_id": "1a2d5ec826e1de17",
+            "sender": "info@news.thefork.it",
+            "subject": "[ATTENZIONE] 20€ di sconto in scadenza",
+            "snippet": "È ora di prenotare il tuo ristorante! ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ",
+            "date": "Sat, 02 Jan 2027 10:22:37 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2d5d1c3924b74f",
+            "thread_id": "1a2d5d1c3924b74f",
+            "sender": "temu@eu.temuemail.com",
+            "subject": "Confirm Your Offer",
+            "snippet": "You received aa Loyalty Reward on Jan 2, 2027. Please check it &gt; ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ",
+            "date": "Sat, 02 Jan 2027 09:53:42 +0000 (UTC)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2d5a181c29b3f9",
+            "thread_id": "1a2d5a181c29b3f9",
+            "sender": "sports@mails.bet365.com",
+            "subject": "Puoi ottenere un bonus fino a €10 ⚽",
+            "snippet": "Se scommetti sulla Serie A questo weekend ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ",
+            "date": "Sat, 02 Jan 2027 09:00:00 +0000 (UTC)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2d58fc00d3f560",
+            "thread_id": "1a2d58fc00d3f560",
+            "sender": "jobalerts-noreply@linkedin.com",
+            "subject": "Deloitte Experienced - SAP Supply Chain and 3 other jobs you may be interested in",
+            "snippet": "Hi Riccardo, Deloitte is hiring for a Experienced - SAP Supply Chain role. This is based on your alert for “Consulente associato”. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+            "date": "Sat, 2 Jan 2027 08:41:37 +0000 (GMT)",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2d58ea32202117",
+            "thread_id": "1a2d58ea32202117",
+            "sender": "message@news1.zalando.com",
+            "subject": "Up to 50% off winter looks",
+            "snippet": "Save on your favourite styles‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+            "date": "Sat, 02 Jan 2027 08:40:24 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2d57f10ff46ab6",
+            "thread_id": "1a2d57f10ff46ab6",
+            "sender": "newsletter@news.veepee.fr",
+            "subject": "Aujourd'hui : Tefal, Jeff Green, Maybelline New York et 22 autres ventes sur Veepee",
+            "snippet": "25 nouvelles ventes aujourd&#39;hui sur Veepee. ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌",
+            "date": "Sat, 02 Jan 2027 08:23:15 +0000",
+            "labels": [
+              "Auto/Newsletter"
+            ],
+            "matched_rules": [
+              "header:List-Unsubscribe"
+            ],
+            "confidence": 0.2
+          }
+        ]
+      },
+      "promotion": {
+        "title": "🏷️ Promotions",
+        "count": 0,
+        "emails": []
+      },
+      "unclassified": {
+        "title": "❓ Unclassified (Review Needed)",
+        "count": 3,
+        "emails": [
+          {
+            "id": "1a2d33fa8f0fdf1c",
+            "thread_id": "1a2d33fa8f0fdf1c",
+            "sender": "assistenza@paypal.it",
+            "subject": "Ricevuta del tuo pagamento a favore di bet365",
+            "snippet": "Riccardo Elleni, hai inviato un pagamento. Ciao Riccardo Elleni Hai pagato 500,00 € EUR a bet365 Commerciante bet365 Data transazione 1 gen 2027 Codice ordine 6368707070 Vedi i dettagli del pagamento",
+            "date": "Fri, 01 Jan 2027 13:54:52 -0800",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2d30a958b30ea8",
+            "thread_id": "1a2d30a958b30ea8",
+            "sender": "assistenza@paypal.it",
+            "subject": "Hai ricevuto denaro",
+            "snippet": "Riccardo Elleni, hai ricevuto 500,00 € EUR. Ciao Riccardo Elleni Enrico Chiariello ti ha inviato 500,00 € EUR Dettagli transazione Codice transazione 87832605VS903490U Data transazione 1 gennaio 2027",
+            "date": "Fri, 01 Jan 2027 12:56:53 -0800",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          },
+          {
+            "id": "1a2d1eab07f66f5e",
+            "thread_id": "1a2d1eab07f66f5e",
+            "sender": "riccardooelleni@gmail.com",
+            "subject": "📧 Daily Email Briefing - 2027-01-01",
+            "snippet": "📧 Daily Email Briefing 2027-01-01 50 Processed 21 Classified 21 Labels Applied 2 Active Labels 📰 Newsletters 19 emails no-reply@spotify.com Tony 2Milli, Kid Yugi live: personalized concert",
+            "date": "Fri, 1 Jan 2027 07:42:28 -0800",
+            "labels": [
+              "Auto/Unclassified"
+            ],
+            "matched_rules": [
+              "default"
+            ],
+            "confidence": 0.2
+          }
+        ]
+      }
+    },
+    "stats": {
+      "started_at": "2027-01-02T14:21:57.748958Z",
+      "total_fetched": 50,
+      "total_classified": 23,
+      "labels_applied": 23,
+      "errors": []
+    }
+  },
+  "chart_data": {
+    "labels": [
+      "Auto/Newsletter",
+      "Auto/Unclassified"
+    ],
+    "values": [
+      20,
+      3
+    ]
+  },
+  "sections": {
+    "important": {
+      "title": "⭐ Important",
+      "count": 0,
+      "emails": []
+    },
+    "work": {
+      "title": "💼 Work",
+      "count": 0,
+      "emails": []
+    },
+    "personal": {
+      "title": "👤 Personal",
+      "count": 0,
+      "emails": []
+    },
+    "newsletter": {
+      "title": "📰 Newsletters",
+      "count": 20,
+      "emails": [
+        {
+          "id": "1a2d68de7eb27afc",
+          "thread_id": "1a2d68de7eb27afc",
+          "sender": "no-reply@primevideo.com",
+          "subject": "Le nuove uscite sono pronte per essere guardate",
+          "snippet": "Troviamo il prossimo titolo da guardare ͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌͏‌",
+          "date": "Sat, 2 Jan 2027 13:19:13 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2d62f050a191b5",
+          "thread_id": "1a2d62f050a191b5",
+          "sender": "hello@splitwise.com",
+          "subject": "Anna R. ti ha aggiunto al gruppo “Belluno 2026” su Splitwise",
+          "snippet": "Ehi Riki! Anna Rampazzo (anna.rampazzo.03@gmail.com) ti ha appena aggiunto al viaggio di gruppo “Belluno 2026” in Splitwise. Visualizza ora Speriamo che Splitwise ti stia piacendo! Se hai una domanda ",
+          "date": "Sat, 02 Jan 2027 11:35:35 +0000 (UTC)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2d60f4286114a7",
+          "thread_id": "1a2d60f4286114a7",
+          "sender": "no-reply@danjohn.com",
+          "subject": "Exclusive Club: i tuoi sconti iniziano prima",
+          "snippet": "I membri hanno accesso anticipato a sconti fino al 50% ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+          "date": "Sat, 02 Jan 2027 11:00:52 +0000 (UTC)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2d5fd9db026743",
+          "thread_id": "1a2d5fd9db026743",
+          "sender": "jobalerts-noreply@linkedin.com",
+          "subject": "On Premise Sales Analyst Intern at Red Bull",
+          "snippet": "Hi Riccardo, Red Bull is hiring for a On Premise Sales Analyst Intern role. This is based on your alert for “Red bull”. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ",
+          "date": "Sat, 2 Jan 2027 10:41:37 +0000 (GMT)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2d5ec826e1de17",
+          "thread_id": "1a2d5ec826e1de17",
+          "sender": "info@news.thefork.it",
+          "subject": "[ATTENZIONE] 20€ di sconto in scadenza",
+          "snippet": "È ora di prenotare il tuo ristorante! ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ͏ ‌ ﻿ ",
+          "date": "Sat, 02 Jan 2027 10:22:37 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2d5d1c3924b74f",
+          "thread_id": "1a2d5d1c3924b74f",
+          "sender": "temu@eu.temuemail.com",
+          "subject": "Confirm Your Offer",
+          "snippet": "You received aa Loyalty Reward on Jan 2, 2027. Please check it &gt; ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ͏ ‌ ",
+          "date": "Sat, 02 Jan 2027 09:53:42 +0000 (UTC)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2d5a181c29b3f9",
+          "thread_id": "1a2d5a181c29b3f9",
+          "sender": "sports@mails.bet365.com",
+          "subject": "Puoi ottenere un bonus fino a €10 ⚽",
+          "snippet": "Se scommetti sulla Serie A questo weekend ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ",
+          "date": "Sat, 02 Jan 2027 09:00:00 +0000 (UTC)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2d58fc00d3f560",
+          "thread_id": "1a2d58fc00d3f560",
+          "sender": "jobalerts-noreply@linkedin.com",
+          "subject": "Deloitte Experienced - SAP Supply Chain and 3 other jobs you may be interested in",
+          "snippet": "Hi Riccardo, Deloitte is hiring for a Experienced - SAP Supply Chain role. This is based on your alert for “Consulente associato”. ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏ ͏",
+          "date": "Sat, 2 Jan 2027 08:41:37 +0000 (GMT)",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2d58ea32202117",
+          "thread_id": "1a2d58ea32202117",
+          "sender": "message@news1.zalando.com",
+          "subject": "Up to 50% off winter looks",
+          "snippet": "Save on your favourite styles‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌ ‌",
+          "date": "Sat, 02 Jan 2027 08:40:24 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2d57f10ff46ab6",
+          "thread_id": "1a2d57f10ff46ab6",
+          "sender": "newsletter@news.veepee.fr",
+          "subject": "Aujourd'hui : Tefal, Jeff Green, Maybelline New York et 22 autres ventes sur Veepee",
+          "snippet": "25 nouvelles ventes aujourd&#39;hui sur Veepee. ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌ ​‌",
+          "date": "Sat, 02 Jan 2027 08:23:15 +0000",
+          "labels": [
+            "Auto/Newsletter"
+          ],
+          "matched_rules": [
+            "header:List-Unsubscribe"
+          ],
+          "confidence": 0.2
+        }
+      ]
+    },
+    "promotion": {
+      "title": "🏷️ Promotions",
+      "count": 0,
+      "emails": []
+    },
+    "unclassified": {
+      "title": "❓ Unclassified (Review Needed)",
+      "count": 3,
+      "emails": [
+        {
+          "id": "1a2d33fa8f0fdf1c",
+          "thread_id": "1a2d33fa8f0fdf1c",
+          "sender": "assistenza@paypal.it",
+          "subject": "Ricevuta del tuo pagamento a favore di bet365",
+          "snippet": "Riccardo Elleni, hai inviato un pagamento. Ciao Riccardo Elleni Hai pagato 500,00 € EUR a bet365 Commerciante bet365 Data transazione 1 gen 2027 Codice ordine 6368707070 Vedi i dettagli del pagamento",
+          "date": "Fri, 01 Jan 2027 13:54:52 -0800",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2d30a958b30ea8",
+          "thread_id": "1a2d30a958b30ea8",
+          "sender": "assistenza@paypal.it",
+          "subject": "Hai ricevuto denaro",
+          "snippet": "Riccardo Elleni, hai ricevuto 500,00 € EUR. Ciao Riccardo Elleni Enrico Chiariello ti ha inviato 500,00 € EUR Dettagli transazione Codice transazione 87832605VS903490U Data transazione 1 gennaio 2027",
+          "date": "Fri, 01 Jan 2027 12:56:53 -0800",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        },
+        {
+          "id": "1a2d1eab07f66f5e",
+          "thread_id": "1a2d1eab07f66f5e",
+          "sender": "riccardooelleni@gmail.com",
+          "subject": "📧 Daily Email Briefing - 2027-01-01",
+          "snippet": "📧 Daily Email Briefing 2027-01-01 50 Processed 21 Classified 21 Labels Applied 2 Active Labels 📰 Newsletters 19 emails no-reply@spotify.com Tony 2Milli, Kid Yugi live: personalized concert",
+          "date": "Fri, 1 Jan 2027 07:42:28 -0800",
+          "labels": [
+            "Auto/Unclassified"
+          ],
+          "matched_rules": [
+            "default"
+          ],
+          "confidence": 0.2
+        }
+      ]
+    }
+  },
+  "last_updated": "2027-01-02T14:22:32.691615Z"
+}
